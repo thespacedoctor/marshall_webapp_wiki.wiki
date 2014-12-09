@@ -3,7 +3,7 @@
 ---
 
 #### Table of Contents ####
-1.  [PESSTO Groups Introduction](#PESSTO Groups Introduction) 
+1.  [PESSTO Groups Introduction](##PESSTO Groups Introduction) 
 2. [Sign in to the PESSTO groups](#Sign in to the PESSTO groups) 
 3. [FAQ](#FAQ) - to be updated as questions arise.
 
