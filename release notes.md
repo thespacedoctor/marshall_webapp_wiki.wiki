@@ -2,23 +2,17 @@
 
 __new feature:__ add a stats page to the marshall - currently contains stats relating to SSDR1 (see top navboar for link to stats page)  
 
-![][20140506_163509]  
-
-[20140506_163509]: 20140506_163509.png "" width=300px  
+[[20140506_163509.png]] 
 
 __new feature:__ added `imageWell` and `imageModal` classes to htmlframework  
 __new feature:__ added cl util to refresh the collate and charset of tables in mysql database  
 __new feature:__ added image well of SSDR1 plots of SOFI & EFOSC imaging data to stats page of the marshall -- there is a button to download each of the plots within the modal that appears when clicking the thumbnail of each plot  
 
-![][20140506_163539]  
-
-[20140506_163539]: 20140506_163539.png "" width=600px  
-
+[[20140506_163539.png]]
+ 
 __feature update:__ added ability to include a classification phase when classifying an object in the marshall  
 
-![][20140506_164347]
-
-[20140506_164347]: 20140506_164347.png "" width=300px
+[[20140506_164347.png]]
 
 __feature update:__ added cl util to convert all tables in mysql database to myisam  
 __feature update:__ added option to set the filename of the image when downloading from imageModal   
@@ -37,30 +31,23 @@ __fixed bug:__ where timeout error text was being written onto sdss images
 
 __new feature:__ added a button to the actions block of non-classified objects that downloads a custom **classification OB** for that object (thanks to Laurent for his script that got me started here!)     
 
-![][20140408_144448]    
-
-[20140408_144448]: 20140408_144448.png "" width=100px    
+[[20140408_144448.png]]    
+   
 
 When clicked the user is presented with a form where they can update the current magnitude estimate of the object (if required) before downloading the OB.    
 
-![][20140408_144512]    
-
-[20140408_144512]: 20140408_144512.png "" width=600px    
+[[20140408_144512.png]]
 
 __new feature:__ **master lightcurves** for all objects are now plotted and presented both in the overview tab and the new photometry tab of each ticket.    
 
-![][20140408_145035]    
-
-[20140408_145035]: 20140408_145035.png "" width=600px    
+[[20140408_145035.png]]  
 
 The light curve shows (where possible) an **estimate of the current magnitude** by fitting the most recent 10 days of light curve data with a 3rd order polynomial and some other trickery (see [here for more details](http://star.pst.qub.ac.uk/apollo/project%20notes%20for%20...%20generating%20native%20pessto%20marshall%20lightcurves.pessto%20marshall%20native%20lightcurves.py "Project Notes for ... Generating Native Pessto Marshall Lightcurves.PESSTO Marshall Native Lightcurves")).    
 There are also **download buttons** at the bottom of the photometry tabs to download **plain text photometry data** and a **light curve with an absolute time-scale** (not relative to the current date as presented by the marshall)      
 
 __new feature:__ Using the current magnitude estimate, a red warning is now shown above objects that have become **too faint for classification**.    
 
-![][20140408_145627]    
-
-[20140408_145627]: 20140408_145627.png "" width=800px    
+[[20140408_145627.png]]
 
 __new feature:__ added a new importer for the **recalibrated LSQ photometry** data      
 __new feature:__ added a crawler to **grab comments from the individual LSQ candidate pages** (to find, for example, objects they have flagged as asteroids)      
@@ -77,33 +64,23 @@ __fixed bug:__ in calculation in official date of lastNonDetectionDate of object
 
 __new feature:__ added a table-view to view objects in a table as opposed to the ticket view. Click on the 'rows' button in the new view selector panel in the toolbar to see this new view.        
 
-![][20140305_155249]        
-
-[20140305_155249]: /wiki/assets/images/20140305_155249.png "" width=200px        
+[[20140305_155249.png]]    
 
 Click anywhere on an object's row to view the object's full ticket. Click on a column header to sort by that attribute, click again to reverse sort.        
 
-![][20140305_155431]        
-
-[20140305_155431]: /wiki/assets/images/20140305_155431.png "" width=800px        
+[[20140305_155431.png]]    
 
 __new feature:__ added two new plain text views for the marshall; csv and human readable plain text. Click on either of the two buttons on the right hand side of the new view selector panel in the toolbar.        
 
-![][20140305_155732]        
-
-[20140305_155732]: /wiki/assets/images/20140305_155732.png "" width=200px        
+[[20140305_155732.png]]       
 
 __new feature:__ added a download button to download the human readable csv version of the current pessto marshall view. Note this works for any search or list view and preserves sort preferences from whatever marshall page to choose to download from.        
 
-![][20140305_160010]        
-
-[20140305_160010]: /wiki/assets/images/20140305_160010.png "" width=200px        
+[[20140305_160010.png]]  
 
 __feature update:__ added ability to search objects by PI name - you can now search via your own name if you are a PI and bookmark the search URL for quick access to all your objects (thanks Matt Nicholl for request.)        
 
-![][20140305_160320]        
-
-[20140305_160320]: /wiki/assets/images/20140305_160320.png "" width=200px        
+[[20140305_160320.png]]   
 
 __feature update:__ cleanup up the ticket table toolbar        
 __feature update:__ increased frequency of OGLE parser - parses every 1hr (was every 3hrs)        
@@ -117,9 +94,7 @@ __fixed bug:__ where NED links weren't working due to the precision of ra and de
 
 __new feature:__ added a drop-down list of web-service tools for each objects (NED, VizieR ....). The top level wrench button should explode __all__ of links into new tabs in you browser.        
 
-![][20140226_143731]      
-
-[20140226_143731]: /wiki/assets/images/20140226_143731.png "" width=200px      
+[[20140226_143731.png]]   
 
 Two things to note:      
 
@@ -130,29 +105,21 @@ If you want to add other service tools please let Dave know.
 
 __new feature:__ added helper text for many of the 'clickable' elements on the webpages. Hover over an element for secondary information.        
 
-![][20140226_143950]      
-
-[20140226_143950]: /wiki/assets/images/20140226_143950.png "" width=400px      
+[[20140226_143950.png]]  
 
 __new feature:__ added link to calendar of supplementary telescope time and instructions on how to add to the calendar into the marshall navbar      
 
-![][20140226_144055]      
-
-[20140226_144055]: /wiki/assets/images/20140226_144055.png "" width=400px      
+[[20140226_143950.png]]
 
 __feature update:__ added host redshift to host ticket block if available        
 __feature update:__ added server-side skymapper image caching        
 __feature update:__ cleaned up action button so they are now smaller and not as cluttered        
 
-![][20140226_144205]      
-
-[20140226_144205]: /wiki/assets/images/20140226_144205.png "" width=200px      
+[[20140226_144205.png]]
 
 __feature update:__ converted atel link in ticket-footer to drop-down to save space. Click the caret for drop-down menu and the button to explode all atel links into new browser tabs.      
 
-![][20140226_144314]      
-
-[20140226_144314]: /wiki/assets/images/20140226_144314.png "" width=200px      
+[[20140226_144314.png]]
 
 __feature update:__ links to external pages and assets should now open in a new tab in the user's browser        
 __feature update:__ option to add PI name only appears on objects that have been classified        
@@ -164,30 +131,24 @@ __fixed bug:__ manually updated skymapper images and urls after SMT > SKY name c
 
 __new feature:__ added ability to add/change PI on object tickets        
 
-![][20140221_164945]      
+[[20140221_164945.png]]]   
 
 __new feature:__ added link in identity section of ticket to email the PI of the object (if PI is set)        
 
-![][20140221_165008]      
-
-[20140221_165008]: /wiki/assets/images/20140221_165008.png "" width=200px      
-[20140221_164945]: /wiki/assets/images/20140221_164945.png "" width=200px      
+[[20140221_165008.png]]           
 
 ## February 21, 2014, v1.3      
 
 __new feature:__ added notifications to appear when an object has been moved to another workflow list. There is now the possibility to undo the move.      
 
-![][20140221_121715]      
+[[20140221_121715.png]]     
 
 __new feature:__ added option in function-bar to select the number of tickets to be displayed per page        
 
-![][20140221_121639]      
+[[20140221_121639.png]]   
 
 __fixed bug:__ in ogle html parser        
 __fixed bug:__ a few display bugs in firefox rendering        
-
-[20140221_121639]: /wiki/assets/images/20140221_121639.png "" width=400px      
-[20140221_121715]: /wiki/assets/images/20140221_121715.png "" width=600px      
 
 ## February 18, 2014 v 1.21      
 
@@ -221,9 +182,7 @@ __fixed bug:__ where crts comments where being added to the wrong pessto objects
 
 __new feature:__ added icons to each of the mutually exclusive workflow lists in the sidebar and the icon for the host list beside the object ID in the overview tab of each ticket        
 
-![][20140131_112856]        
-
-[20140131_112856]: /wiki/assets/images/20140131_112856.png "" width=400px        
+[[20140131_112856.png]]
 
 __feature update:__  added new fonts        
 __feature update:__ added 'date added' to object info block of tickets        
@@ -246,9 +205,7 @@ __fixed bug:__ in cone search algorithm
 
 __new feature:__ added a sort bar to the marshall ticket pages        
 
-![][20140123_161405]        
-
-[20140123_161405]: /wiki/assets/images/20140123_161405.png "" width=600px        
+[[20140123_161405.png]] 
 
 __new feature:__ added atel workflow dropdown          
 
@@ -321,7 +278,7 @@ A **major update the the framework** supporting the pessto marshall. **MANY bug 
 * CRTS object parsing has been put on hold - the VOEvent parsing consumed all the memory on the marshall web-server knocking the marshall off-line.      
 * A *fail* drop down menu has been added to the *queued for classification* list - if there's crap signal in the quick reductions, or nothing there at all, you can choose to just archive the object or move it back into the *classification targets* queue.      
 
-![](/assets/images/2012.12.04t13.46s02_mac_screengrab.png)      
+[[2012.12.04t13.46s02_mac_screengrab.png]]   
 
 * Other minor bug fixes.      
 
@@ -330,11 +287,11 @@ A **major update the the framework** supporting the pessto marshall. **MANY bug 
 
 * Added the ability to move objects from the *follow queue* to a *followup complete* list. This move option is available only for objects in the followup queue.      
 
-![](/assets/images/2012.12.02t18.49s12_mac_screengrab.png)      
+[[2012.12.02t18.49s12_mac_screengrab.png]]      
 
 The *followup Complete* listing can be found in the reference section of the left sidebar.      
 
-![](/assets/images/2012.12.02t18.49s43_mac_screengrab.png)      
+[[2012.12.02t18.49s43_mac_screengrab.png]]    
 
 Note you can move objects from the *followup complete* list back into the *followup queue* if, for instance, you wish to get some late time observations in a couple of months time.      
 
@@ -401,13 +358,13 @@ http://ogle.astrouw.edu.pl/ogle4/transients/transients.html
 * The marshall workflow is now fully implemented within the marshall - an object can now be processed from the inbox and make it's way through the marshall, appearing in the relevant 'queues' at the correct time, see screencasts 001 and 002 for more details.      
 * Ability to create a new object 'ticket' from scratch using the 'create new object' button.      
 
-![create new ticket button](/assets/images/2012.09.07t15.02s52_mac_screengrab.png "create new ticket button")       
+[[2012.09.07t15.02s52_mac_screengrab.png]]     
 
-![create new ticket form](/assets/images/2012.09.07t15.05s15_mac_screengrab.png "create new ticket form")       
+[[2012.09.07t15.05s15_mac_screengrab.png]]      
 
 * Users now have the capability to classify objects within the marshall via a 'classify' button on the top left of the object ticket. This pulls down a dropdown form.      
 
-![classify form](/assets/images/2012.09.07t15.08s03_mac_screengrab.png 'classify form')      
+[[2012.09.07t15.08s03_mac_screengrab.png]]    
 
 * add ability to comment on candidates      
 
