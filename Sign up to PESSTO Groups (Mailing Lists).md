@@ -1,7 +1,3 @@
-# Sign-up to Pessto Groups (Mailing Lists) 
-
----
-
 #### Table of Contents ####
 1.  [PESSTO Groups Introduction](#pessto-groups-introduction) 
 2. [Sign in to the PESSTO groups](#sign-in-to-the-pessto-groups) 
