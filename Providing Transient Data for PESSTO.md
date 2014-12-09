@@ -17,7 +17,7 @@ The **PESSTO Marshall is built off the back of a MySQL database** and in general
 
 Generally the schema of MySQL tables and CSV files can be added to without breaking the Marshall import code, but **even small changes to any kind of markup language (HTML, XML, VOEvents …) schema can give us headaches**. Also with markup languages we’ve found that each single transient event has a few pages associated with it, so we end up parsing thousands of pages every hour just to keep on top of the data stream - that’s a lot of wget and CPU!
 
-LSQ is an example of a robust data stream - it consists of just 2 CSV files updated regularly and served from permanent URLS[^passwords]
+LSQ is an example of a robust data stream - it consists of just 2 CSV files updated regularly and served from permanent URLS<sup>1</sup>
 
 1. [The LSQ candidates](http://portal.nersc.gov/project/lssn/test/ryan/adb/pessto/candidates.csv) which we parse and scan for new discoveries.
 2. [The LSQ observations](http://portal.nersc.gov/project/lssn/test/ryan/adb/pessto/candidates_obs.csv) which we parse for new observations of previously discovered transient candidates.
@@ -69,4 +69,4 @@ These CSV files **contain only data from the past 4 weeks** of LSQ observations 
 
 Please note that by no means do you have to copy what LSQ have given us - many of the columns will be unique to the LSQ survey and their setup. As a general rule w’eve found that it's best that you just give us ALL the information you have that you think is relevant. It's easier for us to disregard information than to keep coming back to you and asking for extra columns to be added to the data you give us. 
 
-[^passwords]: Email Dave Young if you need credentials
+1: Email Dave Young if you need credentials
