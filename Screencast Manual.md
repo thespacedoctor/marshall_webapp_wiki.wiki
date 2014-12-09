@@ -26,15 +26,11 @@ Here's a simple schematic of the marshall workflow - note that not all aspects o
 ### **SC002**: the marshall user interface[aootui] ###
 **posted September 7, 2012** - Marshall v0.5
 
-<span class="center"> <iframe width="640" height="480" src="http://www.youtube.com/embed/IS3R0gG_dBs" frameborder="0" allowfullscreen></iframe></span>
-
-[watch this video on youtube](http://youtu.be/IS3R0gG_dBs)
+[![](http://i.imgur.com/N1Zizx8.png)](http://youtu.be/IS3R0gG_dBs)
 
 ## The search bar
 
-![The search bar][sbi]
-
-[sbi]: /assets/images/2012.11.21t13.56s11_mac_screengrab.png
+[[2012.11.21t13.56s11_mac_screengrab.png]]
 
 To search for an object or a group of objects type in partial or full object names into the search bar.
 
@@ -43,13 +39,11 @@ To search for an object or a group of objects type in partial or full object nam
 
 <span class="center"> <iframe width="640" height="480" src="http://www.youtube.com/embed/xGQp9MflcfQ" frameborder="0" allowfullscreen></iframe></span>
 
-[watch this video on youtube](http://www.youtube.com/watch?v=xGQp9MflcfQ)
+[![](http://i.imgur.com/ZB0e76d.png)](http://www.youtube.com/embed/xGQp9MflcfQ)
 
 ## The sort bar
 
-![The sort bar][stbi]
-
-[stbi]: /assets/images/2012.11.21t13.59s36_mac_screengrab.png
+[[2012.11.21t13.59s36_mac_screengrab.png]]
 
 Within any page you can sort by almost whatever you want! The marshall will try and guess what you mean, so for example if you want to sort by redshift type *redshift* or *z* into the sort bar. The bar will turn from red to green whenever the marshall understands. Here's an incomplete list of the keyword the sort-bar should recognise:
 
@@ -58,15 +52,13 @@ Within any page you can sort by almost whatever you want! The marshall will try 
 ### **SC004**: the sort-bar ###
 **posted November 22, 2012** - Marshall v0.61
 
-<span class="center"> <iframe width="640" height="480" src="http://www.youtube.com/embed/EmX0QUluz6g" frameborder="0" allowfullscreen></iframe></span>
-
-[watch this video on youtube](http://www.youtube.com/watch?v=EmX0QUluz6g)
+[![](http://i.imgur.com/E3cgrmS.png)](http://www.youtube.com/embed/EmX0QUluz6g)
 
 ## Building a Custom URL
 
 Many of the big online search engines use a special syntax that allow a user to build their own search URL. The power of this syntax is in the flexibility it gives the user to build any type of search query they desire - from a very board to an extremely specific search.
 
-!["google url with search tokens"][img1]
+[[2012.09.28t11.43s20_mac_screengrab.png]]
 
 I have been building this same syntax into the pessto marshall urls with what I am call *search and sort tokens*. The standard marshall URL is:
 
@@ -74,10 +66,7 @@ I have been building this same syntax into the pessto marshall urls with what I 
 
 This is followed by a `?` to indicate that we are are about include some search and sort tokens. Each token includes a key and a value and is written as `key=value`. Finally each token is separated by an `&`.
 
-!["url syntax"][img2]
-
-[img1]: /assets/images/2012.09.28t11.43s20_mac_screengrab.png
-[img2]: /assets/images/2012.09.28t12.23s42_mac_screengrab.png width="800px"
+[[2012.09.28t12.23s42_mac_screengrab.png]]
 
 Up-to-date list of the search and sort tokens
 -------------------------------------------------------------------
@@ -93,7 +82,5 @@ Up-to-date list of the search and sort tokens
 ### **SC005**: building custom urls ###
 **posted November 22, 2012** - Marshall v0.61
 
-<span class="center"> <iframe width="640" height="480" src="http://www.youtube.com/embed/xXT47gUF_K0" frameborder="0" allowfullscreen></iframe></span>
-
-[watch this video on youtube](http://www.youtube.com/watch?v=xXT47gUF_K0)
+[![](http://i.imgur.com/2rCnwMa.png)](http://www.youtube.com/embed/xXT47gUF_K0)
 
