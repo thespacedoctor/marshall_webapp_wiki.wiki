@@ -9,7 +9,7 @@
 
 ---
 
-## PESSTO Groups Introduction[PESSTO Groups Introduction] ##
+## PESSTO Groups Introduction
 
 **The PESSTO Groups' primary function are to act as mailing lists.** So, for instance, if you’re a member of the 'All at PESSTO' group you can both:  
 	
