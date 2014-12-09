@@ -1,6 +1,6 @@
 ## Release Notes
 
-Here you will find the release notes for the marshall.
+Here you will find the [release notes](release notes) for the marshall.
 
 ## Questions, Requests and Bugs ##
 
