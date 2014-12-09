@@ -22,7 +22,7 @@ The **PESSTO Groups also provide a secondary discussion forum format to both pos
 
 ---
 
-## Signing in to the PESSTO groups[Sign in to the PESSTO groups] ##
+## Signing in to the PESSTO groups
 
 1. Navigate to [http://goo.gl/8T8fg](http://goo.gl/8T8fg). (You might want to bookmark this link).
 
@@ -45,7 +45,7 @@ The **PESSTO Groups also provide a secondary discussion forum format to both pos
 
 ---
 
-## FAQ[FAQ]  ##
+## FAQ
 
 * [I have a personal gmail account, do I have to keep signing in and out every time I want to switch accounts?][I have a personal gmail account]
 * [I'm a PESSTO member but don't have a pessto.org username and password. How do I get one?][I'm a PESSTO member but]
