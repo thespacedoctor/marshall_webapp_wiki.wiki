@@ -71,5 +71,4 @@ These CSV files **contain only data from the past 4 weeks** of LSQ observations 
 
 Please note that by no means do you have to copy what LSQ have given us - many of the columns will be unique to the LSQ survey and their setup. As a general rule w’eve found that it's best that you just give us ALL the information you have that you think is relevant. It's easier for us to disregard information than to keep coming back to you and asking for extra columns to be added to the data you give us. 
 
-[^passwords]: Username: lsq  
-Password: schmidteso  
+[^passwords]: Email Dave Young if you need credentials
