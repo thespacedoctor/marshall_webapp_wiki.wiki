@@ -1,18 +1,16 @@
-# Screencast Manual.
-
 **Note - these screencasts need updated, some information has changed since record them.**
 
 #### Table of Content ####
 
-1. [The Marshall workflow][tmw]
-2. [An overview of the user interface][aootui]
-3. [The search bar][search]
-4. [The sort bar][sort]
-5. [Building Custom URLs][bcu]
+1. [The Marshall workflow](#the-marshall-workflow)
+2. [An overview of the user interface](#an-overview-of-the-user-interface)
+3. [The search bar](#the-search-bar)
+4. [The sort bar](#the-sort-bar)
+5. [Building Custom URLs](#building-custom-urls)
 
 * Marshall workflow diagrams ( [overview](/assets/images/2012.06.18_marshall_ui_workflow.png) | [detailed](/assets/images/2012.06.18_marshall_software_workflow.png) | [keynote talk from June 2012](2012.06.20_pessto_marshall_overview_oxford.key) )
 
-## 1. The Marshall Workflow[tmw] ##
+## The Marshall Workflow
 
 Here's a simple schematic of the marshall workflow - note that not all aspects of the workflow are fully automated yet. For a more detailed overview of the marshall you can see check out this [more involved schematic][detaileds]. You can also download [Dave's keynote][okn] from the Oxford June 2012 meeting.
 
@@ -31,7 +29,7 @@ Here's a simple schematic of the marshall workflow - note that not all aspects o
 [watch this video on youtube](http://www.youtube.com/embed/pnNO6bPpbRM)
 
 
-## 2. An overview of the user interface[tmw] ##
+## An overview of the user interface
 
 ### **SC002**: the marshall user interface[aootui] ###
 **posted September 7, 2012** - Marshall v0.5
@@ -40,7 +38,7 @@ Here's a simple schematic of the marshall workflow - note that not all aspects o
 
 [watch this video on youtube](http://youtu.be/IS3R0gG_dBs)
 
-## 3. The search bar[search] ##
+## The search bar
 
 ![The search bar][sbi]
 
@@ -55,7 +53,7 @@ To search for an object or a group of objects type in partial or full object nam
 
 [watch this video on youtube](http://www.youtube.com/watch?v=xGQp9MflcfQ)
 
-## 4. The sort bar[sort] ##
+## The sort bar
 
 ![The sort bar][stbi]
 
@@ -72,7 +70,7 @@ Within any page you can sort by almost whatever you want! The marshall will try 
 
 [watch this video on youtube](http://www.youtube.com/watch?v=EmX0QUluz6g)
 
-## 5. Building a Custom URL[bcu] ##
+## Building a Custom URL
 
 Many of the big online search engines use a special syntax that allow a user to build their own search URL. The power of this syntax is in the flexibility it gives the user to build any type of search query they desire - from a very board to an extremely specific search.
 
