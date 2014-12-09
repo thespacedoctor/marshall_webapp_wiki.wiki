@@ -54,33 +54,3 @@ Within any page you can sort by almost whatever you want! The marshall will try 
 
 [![](http://i.imgur.com/E3cgrmS.png)](http://www.youtube.com/embed/EmX0QUluz6g)
 
-## Building a Custom URL
-
-Many of the big online search engines use a special syntax that allow a user to build their own search URL. The power of this syntax is in the flexibility it gives the user to build any type of search query they desire - from a very board to an extremely specific search.
-
-[[2012.09.28t11.43s20_mac_screengrab.png]]
-
-I have been building this same syntax into the pessto marshall urls with what I am call *search and sort tokens*. The standard marshall URL is:
-
-	`http://www.pessto.org/pessto/private/marshall/scripts/index.cgi`
-
-This is followed by a `?` to indicate that we are are about include some search and sort tokens. Each token includes a key and a value and is written as `key=value`. Finally each token is separated by an `&`.
-
-[[2012.09.28t12.23s42_mac_screengrab.png]]
-
-Up-to-date list of the search and sort tokens
--------------------------------------------------------------------
-
-| **key** 	| **definition** 	| **accepted value(s) **	|
-| -----	| ------------	| -------------------	| -
-| **bi** 	| body index 	| a predefined list of objects e.g. inbox, allClassified. Note you can set the value to 'all' to show all of the objects in the marshall. 	|
-| **pageMax** 	| maximum number of object tickets to be displayed on a page 	| any integer 	|
-| **pageIndex** 	| given a list of objects this number indicates where in the list to start the displaying the object tickets. For example if pageIndex=23 the marshall shall displaying the specified list of objects from object number 23 in that list. 	| any integer 	|
-| **search** 	| search the marshall of each occurrence of this string - currently only names and akas are searched. Partial and regexs are accepted 	| currently any string 	|
-| **sort** 	| the parameter via which to sort the give marshall object list - intelligent enough to accept a variety of ways defining the same parameter, e.g. abs mag, absolute magnitude, peak abs mag …	| - absolute magnitude, obsdate, magnitude, identity, prediction, distance, redshift, ra, dec, classification 	|
-
-### **SC005**: building custom urls ###
-**posted November 22, 2012** - Marshall v0.61
-
-[![](http://i.imgur.com/2rCnwMa.png)](http://www.youtube.com/embed/xXT47gUF_K0)
-
