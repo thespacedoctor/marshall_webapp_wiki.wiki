@@ -1,5 +1,3 @@
-# Providing Transient Data for PESSTO.
-
 Currently the PESSTO Marshall routinely scans and parses the following sources automatically:
 
 * The ATel (Parsing HTML)
