@@ -19,10 +19,7 @@ Here's a simple schematic of the marshall workflow - note that not all aspects o
 ### **SC001**: A walkthrough of the marshall workflow ###
 **posted September 7, 2012** - Marshall v0.5
 
-[![](http://i.imgur.com/pxQMCKN.png)](http://www.youtube.com/embed/pnNO6bPpbRM)
-
-[watch this video on youtube](http://www.youtube.com/embed/pnNO6bPpbRM)
-
+[![](http://i.imgur.com/KEOYBzF.png)](http://www.youtube.com/embed/pnNO6bPpbRM)
 
 ## An overview of the user interface
 
