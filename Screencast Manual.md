@@ -8,18 +8,13 @@
 4. [The sort bar](#the-sort-bar)
 5. [Building Custom URLs](#building-custom-urls)
 
-* Marshall workflow diagrams ( [overview](/assets/images/2012.06.18_marshall_ui_workflow.png) | [detailed](/assets/images/2012.06.18_marshall_software_workflow.png) | [keynote talk from June 2012](2012.06.20_pessto_marshall_overview_oxford.key) )
+* Marshall workflow diagrams ( [overview](2012.06.18_marshall_ui_workflow.png) | [detailed](2012.06.18_marshall_software_workflow.png) | [keynote talk from June 2012](2012.06.20_pessto_marshall_overview_oxford.key) )
 
 ## The Marshall Workflow
 
-Here's a simple schematic of the marshall workflow - note that not all aspects of the workflow are fully automated yet. For a more detailed overview of the marshall you can see check out this [more involved schematic][detaileds]. You can also download [Dave's keynote][okn] from the Oxford June 2012 meeting.
+Here's a simple schematic of the marshall workflow - note that not all aspects of the workflow are fully automated yet. For a more detailed overview of the marshall you can see check out this [more involved schematic](2012.06.18_marshall_software_workflow.png). You can also download [Dave's keynote](2012.06.20_pessto_marshall_overview_oxford.key) from the Oxford June 2012 meeting.
 
-!["simple schematic of the marshall workflow"][simples]
-
-
-[simples]: /assets/images/2012.06.18_marshall_ui_workflow.png width="500px"
-[detaileds]: /assets/images/2012.06.18_marshall_software_workflow.png
-[okn]: /assets/images/2012.06.20_pessto_marshall_overview_oxford.key
+[[2012.06.18_marshall_ui_workflow.png]]
 
 ### **SC001**: A walkthrough of the marshall workflow ###
 **posted September 7, 2012** - Marshall v0.5
