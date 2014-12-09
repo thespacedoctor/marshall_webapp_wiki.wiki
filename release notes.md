@@ -374,7 +374,7 @@ http://ogle.astrouw.edu.pl/ogle4/transients/transients.html
 ## 2012-08-08 : v0.2      
 
 * 'Move' drop-down buttons added to object tickets - these provide the ability to push objects to the *inbox*, *obs queue* or *follow queue*.       
-![New move dropdown menu](/assets/images/2012.08.09t22.48s44_mac_screengrab.png "New move dropdown menu")      
+[[2012.08.09t22.48s44_mac_screengrab.png]]
 * Fixed : top navigation bar *marshall* link fixed.       
 * Fixed (partially) : Marshall now displayed somewhat ok in Firefox (except for some strange image quirks to be ironed out).      
 * Fixed : Issue of blocked links and images of PS1 objects - username and password now bypassed.      
