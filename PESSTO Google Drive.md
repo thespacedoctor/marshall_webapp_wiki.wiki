@@ -1,5 +1,3 @@
-# PESSTO Google Drive.
-
 You can login to the [pessto google drive area](http://docs.pessto.org "Redirecting...") with your pessto username and password.
 
 If you already use google docs under a different account, please free free to share the pessto docs/collections with that account, but do not share with others outside of the pessto community. If you are new to google drive please see these videos for:
