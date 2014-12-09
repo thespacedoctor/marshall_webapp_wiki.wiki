@@ -16,7 +16,10 @@ To **request a new feature for the marshall**, or to **report a bug** please add
 
 Any **questions** you have that are not answered below, or within the tutorial screencasts, please email [marshall@pessto.org](mailto:marshall@pessto.org) - answers will then be posted on [the marshall forum](https://groups.google.com/a/pessto.org/forum/#!forum/marshall).
 
-
 ## Screencast Manual
 
 Here you will find the [screencast manual](screencast manual).
+
+## API
+
+[Details of the Marshall API can be found here](API).
