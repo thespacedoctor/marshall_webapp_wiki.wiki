@@ -1,5 +1,3 @@
-# Marshall Release Notes.      
-
 ## May 6, 2014, v1.5  
 
 __new feature:__ add a stats page to the marshall - currently contains stats relating to SSDR1 (see top navboar for link to stats page)  
