@@ -4,7 +4,7 @@ Here you will find the [release notes](release notes) for the marshall.
 
 ## Questions, Requests and Bugs ##
 
-To **request a new feature for the marshall**, or to **report a bug** please add it to the issues tracker here in github. Click on the `issues` icon in the right-sidebar:
+To **request a new feature for the marshall**, or to **report a bug** please add it to the [issues tracker here in this github repo](https://github.com/thespacedoctor/marshall_webapp_wiki/issues). Click on the `issues` icon in the right-sidebar:
 
 ![](http://i.imgur.com/dh4Pnoc.png)
 
