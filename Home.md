@@ -11,4 +11,4 @@ Any **questions** you have that are not answered below, or within the tutorial s
 
 ## Screencast Manual
 
-Here you will find the screencast manual.
+Here you will find the [screencast manual](screencast manual).
