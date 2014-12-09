@@ -47,13 +47,6 @@ The **PESSTO Groups also provide a secondary discussion forum format to both pos
 
 ## FAQ
 
-* [I have a personal gmail account, do I have to keep signing in and out every time I want to switch accounts?][I have a personal gmail account]
-* [I'm a PESSTO member but don't have a pessto.org username and password. How do I get one?][I'm a PESSTO member but]
-* [Is my pessto.org account another email account that I have to manage?][Is my pessto.org account another email account]
-* [What happened to the old ESO-PUBSPEC(@)jiscmail.ac.uk mailing list?][What happened to the old ESO-PUBSPEC]
-* [I'm not receiving posts via email from any group besides all(@)pessto.org, why not?][I'm not receiving posts via email from any]
-* [What are the email addresses for the various PESSTO groups?][What are the email addresses for the various]
-
 #### I have a personal gmail account, do I have to keep signing in and out every time I want to switch accounts?[I have a personal gmail account]
 
 No. Google allows multiple signins for the same browser. You can 'add an account' to make it very easy to switch between multiple accounts. First select 'Add Account',
