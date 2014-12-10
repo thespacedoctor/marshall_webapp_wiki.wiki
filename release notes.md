@@ -1,3 +1,42 @@
+## December 10, 2014, v2.0
+
+__new feature:__ Individual user authentication and authorisation. You will be presented with a login page when you first navigate to the marshall URL.
+
+![](http://i.imgur.com/3CxgVNP.png)
+
+You will also see your username at the top left handside of the marshall:
+
+![](http://i.imgur.com/saRiuvc.png)
+
+The benefits of individual logins are:
+
+* You no longer have to fill in your name when adding comments, classifications or creating new tickets.
+* Every event in the marshall is now tracked - I'm developing a new history tab for each object ticket showing the timeline of events (when it was added to marshall, when it was moved from one list to another and by whom...)
+* Greater security
+* I can assign various levels of authorisation to different users - e.g. read only, or ability to edit/delete entries etc.
+* And a few more less exciting benefits
+
+__new feature:__ The marshall is now built as a WSGI app (was CGI). This means there's now persistance across page reloads and allowed for individual authentication. It also means that the marshall should be faster (in theory) and we have user sessions which will be very useful for developing other features.
+__new feature:__ Comment counts
+
+![](http://i.imgur.com/ElUDaK4.png)
+
+__new feature:__ github bug tracker (see navbar for link)
+
+![](http://i.imgur.com/jHUepAK.png)
+
+__feature update:__ tidied up view switcher and download options (JSON is now an option accross the marshall for plain text downloads)
+
+![](http://i.imgur.com/LgraDos.png)
+
+__feature update:__ list and search count results above marshall tickets/tables
+
+![](http://i.imgur.com/7Nc4etj.png)
+
+__feature update:__ forms have being tidied up (especially the rubbish OB forms)
+
+__bug fixes__: many!
+
 ## May 6, 2014, v1.5  
 
 __new feature:__ add a stats page to the marshall - currently contains stats relating to SSDR1 (see top navboar for link to stats page)  
