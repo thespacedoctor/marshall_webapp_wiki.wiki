@@ -1,3 +1,20 @@
+## December 19, 2014, v2.1
+
+__new feature:__ [MASTER](http://observ.pereplet.ru/sn_e.html) transients are now imported automatically (with image stamps and comments)
+__new feature:__ [TOCP](http://www.cbat.eps.harvard.edu/unconf/tocp.html "CBAT "Transient Objects Confirmation Page"") transients are now imported automatically (with comments)
+__new feature:__ [Bright SN List](http://www.rochesterastronomy.org/snimages/ "Bright Supernova") transients are now imported automatically (with image stamps)
+
+__feature update:__ flickr links in marshall which caused broken stamp links are now converted to links to the original image uploaded to flickr
+__feature update:__ SDSS stamps, survey stamps and lightcurves now generated as transients enters the marshall (no latency)
+__feature update:__ if an object in the archive list is 'discovered' for the first time by a different survey, it floats back into the inbox
+__feature update:__ comments older than 14 days are now given absolute dates instead of the old relative dates (thanks Cosimo for suggestion)
+
+![](http://i.imgur.com/xrXTWvi.png)
+
+__bug fix:__ urls to stats pages and calendars now work again
+__bug fix:__ aka names now always appear below image stamps (no longer float to the right)
+
+
 ## December 10, 2014, v2.0
 
 __new feature:__ Individual user authentication and authorisation. You will be presented with a login page when you first navigate to the marshall URL.
