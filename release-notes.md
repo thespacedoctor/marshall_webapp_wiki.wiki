@@ -1,509 +1,531 @@
-## March 16, 2015, v2.2
+## March 16, 2015, v2.2  
 
-__new feature:__ added a snooze button to the inbox tickets. Whenever there's not enough data to determine whether we want to classify an object, hit the snooze button. The object will reappear whenever more photometry is added to the marshall.
+__new feature:__ added a snooze button to the inbox tickets. Whenever there's not enough data to determine whether we want to classify an object, hit the snooze button. The object will reappear whenever more photometry is added to the marshall.  
 
-![](http://i.imgur.com/evgce93.png)
+![][1]  
 
-__new feature:__ added an 'object resurrector' that scans the archive for objects that are on the rise again and moves them back to the inbox
+__new feature:__ added an 'object resurrector' that scans the archive for objects that are on the rise again and moves them back to the inbox  
 
-![](http://i.imgur.com/O3NOL5t.png)
+![][2]  
 
-**new feature:** history tabs added to each ticket - gives a timeline of events as an object ticket travels through the marshall
+**new feature:** history tabs added to each ticket - gives a timeline of events as an object ticket travels through the marshall  
 
-![](http://i.imgur.com/rOwHeQ3.png)
+![][3]  
 
-**new feature:**  new object priority scheme added
+**new feature:**  new object priority scheme added  
 
-If you select `classification targets`, `followup targets` or `all targets` from the sidebar, you will see the tickets now have a colour coded priority scheme.
+If you select `classification targets`, `followup targets` or `all targets` from the sidebar, you will see the tickets now have a colour coded priority scheme.  
 
-![](http://i.imgur.com/tC1RQIm.png)
+![][4]  
 
-For the classification targets you can choose between:
+For the classification targets you can choose between:  
 
-1. HIGH (green)
-2. MEDIUM (amber)
-3. LOW (red) 
+1. HIGH (green)  
+2. MEDIUM (amber)  
+3. LOW (red)   
 
-and for the followup targets the scheme is the familiar:
+and for the followup targets the scheme is the familiar:  
 
-1. CRITICAL (green)
-2. IMPORTANT (amber)
-3. USEFUL (red) 
+1. CRITICAL (green)  
+2. IMPORTANT (amber)  
+3. USEFUL (red)   
 
-To change the priority of the object select an option from the new dropdown in the actions block of the ticket:
+To change the priority of the object select an option from the new dropdown in the actions block of the ticket:  
 
-![](http://i.imgur.com/YJVDQDd.png)
+![][5]  
 
-and finally to sort by priority, select priority from the sort-by dropdown:
+and finally to sort by priority, select priority from the sort-by dropdown:  
 
-![](http://i.imgur.com/hODhYut.png)
-
-
-**feature update:** bright sne list only added to the marshall if the transient already exists in marshall
-**feature update:** tocp comments now updated on archived objects
-**feature update:** added initial LSQ discovery date marshall entries to transient history comments
-**feature update:** html table view option now persists between page clicks
-**feature update:** the default number of rows in html table view is increase from 10 to 100
-**feature update:** add an "all" list to the reference section of the sidebar to few all tickets in the marshall
-**feature update:** history comments now show when object added directly to the archive
-**feature update:** add more info in sdss when navigating to the location in sdss
-**feature update:** action buttons increased in size & various bug fixes
-**feature update:** updated sdss checker for new sdss urls
+![][6]  
 
 
-**fixed bug:** classification date was showing as the date the classification was entered into the marshall rather than the actual date of the classification
-**fixed bug:** some flicker URLs where not getting converted to images
-**fixed bug:** rescue orphan code was locking mysql tables for too long causing internal server errors
-**fixed bug:** in escaping characters in comments
-**fixed bug:** in orphan rescuer code
-**fixed bug:** where current mag estimate > 20.5 the OB generator crashed
-**fixed bug:** pessto icon in sidebar now links to inbox
-**fixed bug:** corrected name field in OBs so files are not overwritten in P2PP
-**fixed bug:** classification form now showing dropdowns
-**fixed bug:** in classification of objects where no phase is given
-**fixed bug:** in ordering lists by latest comment
-**fixed bug:** in atel parser (more human errors in atels)
-**fixed bug:** in parsing unicode in atels
-**fixed bug:** when passing credentials to single document web downloader
-**fixed bug:** in cone search algorithm
-
-## December 19, 2014, v2.1
-
-__new feature:__ [MASTER](http://observ.pereplet.ru/sn_e.html) transients are now imported automatically (with image stamps and comments)  
-__new feature:__ [TOCP](http://www.cbat.eps.harvard.edu/unconf/tocp.html "CBAT "Transient Objects Confirmation Page"") transients are now imported automatically (with comments)  
-__new feature:__ [Bright SN List](http://www.rochesterastronomy.org/snimages/ "Bright Supernova") transients are now imported automatically (with image stamps)  
-
-__feature update:__ flickr links in marshall which caused broken stamp links are now converted to links to the original image uploaded to flickr  
-__feature update:__ SDSS stamps, survey stamps and lightcurves now generated as transients enters the marshall (no latency)  
-__feature update:__ if an object in the archive list is 'discovered' for the first time by a different survey, it floats back into the inbox  
-__feature update:__ comments older than 14 days are now given absolute dates instead of the old relative dates (thanks Cosimo for suggestion)  
-
-![](http://i.imgur.com/xrXTWvi.png)
-
-__bug fix:__ urls to stats pages and calendars now work again  
-__bug fix:__ aka names now always appear below image stamps (no longer float to the right)  
+**feature update:** bright sne list only added to the marshall if the transient already exists in marshall  
+**feature update:** tocp comments now updated on archived objects  
+**feature update:** added initial LSQ discovery date marshall entries to transient history comments  
+**feature update:** html table view option now persists between page clicks  
+**feature update:** the default number of rows in html table view is increase from 10 to 100  
+**feature update:** add an "all" list to the reference section of the sidebar to few all tickets in the marshall  
+**feature update:** history comments now show when object added directly to the archive  
+**feature update:** add more info in sdss when navigating to the location in sdss  
+**feature update:** action buttons increased in size & various bug fixes  
+**feature update:** updated sdss checker for new sdss urls  
 
 
-## December 10, 2014, v2.0
+**fixed bug:** classification date was showing as the date the classification was entered into the marshall rather than the actual date of the classification  
+**fixed bug:** some flicker URLs where not getting converted to images  
+**fixed bug:** rescue orphan code was locking mysql tables for too long causing internal server errors  
+**fixed bug:** in escaping characters in comments  
+**fixed bug:** in orphan rescuer code  
+**fixed bug:** where current mag estimate > 20.5 the OB generator crashed  
+**fixed bug:** pessto icon in sidebar now links to inbox  
+**fixed bug:** corrected name field in OBs so files are not overwritten in P2PP  
+**fixed bug:** classification form now showing dropdowns  
+**fixed bug:** in classification of objects where no phase is given  
+**fixed bug:** in ordering lists by latest comment  
+**fixed bug:** in atel parser (more human errors in atels)  
+**fixed bug:** in parsing unicode in atels  
+**fixed bug:** when passing credentials to single document web downloader  
+**fixed bug:** in cone search algorithm  
 
-__new feature:__ Individual user authentication and authorisation. You will be presented with a login page when you first navigate to the marshall URL.
+## December 19, 2014, v2.1  
 
-![](http://i.imgur.com/3CxgVNP.png)
+__new feature:__ [MASTER][7] transients are now imported automatically (with image stamps and comments)    
+__new feature:__ [TOCP][8] transients are now imported automatically (with comments)    
+__new feature:__ [Bright SN List][9] transients are now imported automatically (with image stamps)    
 
-You will also see your username at the top left handside of the marshall:
+__feature update:__ flickr links in marshall which caused broken stamp links are now converted to links to the original image uploaded to flickr    
+__feature update:__ SDSS stamps, survey stamps and lightcurves now generated as transients enters the marshall (no latency)    
+__feature update:__ if an object in the archive list is 'discovered' for the first time by a different survey, it floats back into the inbox    
+__feature update:__ comments older than 14 days are now given absolute dates instead of the old relative dates (thanks Cosimo for suggestion)    
 
-![](http://i.imgur.com/saRiuvc.png)
+![][10]  
 
-The benefits of individual logins are:
-
-* You no longer have to fill in your name when adding comments, classifications or creating new tickets.
-* Every event in the marshall is now tracked - I'm developing a new history tab for each object ticket showing the timeline of events (when it was added to marshall, when it was moved from one list to another and by whom...)
-* Greater security
-* I can assign various levels of authorisation to different users - e.g. read only, or ability to edit/delete entries etc.
-* And a few more less exciting benefits
-
-__new feature:__ The marshall is now built as a WSGI app (was CGI). This means there's now persistance across page reloads and allowed for individual authentication. It also means that the marshall should be faster (in theory) and we have user sessions which will be very useful for developing other features.
-__new feature:__ Comment counts
-
-![](http://i.imgur.com/ElUDaK4.png)
-
-__new feature:__ github bug tracker (see navbar for link)
-
-![](http://i.imgur.com/jHUepAK.png)
-
-__feature update:__ tidied up view switcher and download options (JSON is now an option accross the marshall for plain text downloads)
-
-![](http://i.imgur.com/LgraDos.png)
-
-__feature update:__ list and search count results above marshall tickets/tables
-
-![](http://i.imgur.com/7Nc4etj.png)
-
-__feature update:__ forms have being tidied up (especially the rubbish OB forms)
-
-__bug fixes__: many!
-
-## May 6, 2014, v1.5  
-
-__new feature:__ add a stats page to the marshall - currently contains stats relating to SSDR1 (see top navboar for link to stats page)  
-
-[[20140506_163509.png]] 
-
-__new feature:__ added `imageWell` and `imageModal` classes to htmlframework  
-__new feature:__ added cl util to refresh the collate and charset of tables in mysql database  
-__new feature:__ added image well of SSDR1 plots of SOFI & EFOSC imaging data to stats page of the marshall -- there is a button to download each of the plots within the modal that appears when clicking the thumbnail of each plot  
-
-[[20140506_163539.png]]
- 
-__feature update:__ added ability to include a classification phase when classifying an object in the marshall  
-
-[[20140506_164347.png]]
-
-__feature update:__ added cl util to convert all tables in mysql database to myisam  
-__feature update:__ added option to set the filename of the image when downloading from imageModal   
-__feature update:__ added timers to the crontab scripts to keep an eye on which tasks are a drain on CPU  
-__feature update:__ made the `update_transientbucketsummaries_flags.py` script 35% more efficient  
-__feature update:__ marshall now clears out `/tmp` directory of stale files (~2 days old) to free up space  
-__feature update:__ updated image modals to add download links for all images and moves heavy lifting done in javascript to the generated html  
-__fixed bug:__ in script run on marshall page load to update the counts in sidebar causing apache error logs to fill with unnecessary errors  
-__fixed bug:__ in sdss image stamp downloads -- reorganised the URL queryString to speed up downloads  
-__fixed bug:__ in wiserep data export (mysql database engine issue)  
-__fixed bug:__ increased resolution in imaging placeholders  
-__fixed bug:__ where timeout error text was being written onto sdss images  
+__bug fix:__ urls to stats pages and calendars now work again    
+__bug fix:__ aka names now always appear below image stamps (no longer float to the right)    
 
 
-## April 14, 2014, v1.41      
+## December 10, 2014, v2.0  
 
-__new feature:__ added a button to the actions block of non-classified objects that downloads a custom **classification OB** for that object (thanks to Laurent for his script that got me started here!)     
+__new feature:__ Individual user authentication and authorisation. You will be presented with a login page when you first navigate to the marshall URL.  
 
-[[20140408_144448.png]]    
+![][11]  
+
+You will also see your username at the top left handside of the marshall:  
+
+![][12]  
+
+The benefits of individual logins are:  
+
+* You no longer have to fill in your name when adding comments, classifications or creating new tickets.  
+* Every event in the marshall is now tracked - I'm developing a new history tab for each object ticket showing the timeline of events (when it was added to marshall, when it was moved from one list to another and by whom...)  
+* Greater security  
+* I can assign various levels of authorisation to different users - e.g. read only, or ability to edit/delete entries etc.  
+* And a few more less exciting benefits  
+
+__new feature:__ The marshall is now built as a WSGI app (was CGI). This means there's now persistance across page reloads and allowed for individual authentication. It also means that the marshall should be faster (in theory) and we have user sessions which will be very useful for developing other features.  
+__new feature:__ Comment counts  
+
+![][13]  
+
+__new feature:__ github bug tracker (see navbar for link)  
+
+![][14]  
+
+__feature update:__ tidied up view switcher and download options (JSON is now an option accross the marshall for plain text downloads)  
+
+![][15]  
+
+__feature update:__ list and search count results above marshall tickets/tables  
+
+![][16]  
+
+__feature update:__ forms have being tidied up (especially the rubbish OB forms)  
+
+__bug fixes__: many!  
+
+## May 6, 2014, v1.5    
+
+__new feature:__ add a stats page to the marshall - currently contains stats relating to SSDR1 (see top navboar for link to stats page)    
+
+[[20140506_163509.png]]   
+
+__new feature:__ added `imageWell` and `imageModal` classes to htmlframework    
+__new feature:__ added cl util to refresh the collate and charset of tables in mysql database    
+__new feature:__ added image well of SSDR1 plots of SOFI & EFOSC imaging data to stats page of the marshall -- there is a button to download each of the plots within the modal that appears when clicking the thumbnail of each plot    
+
+[[20140506_163539.png]]  
    
+__feature update:__ added ability to include a classification phase when classifying an object in the marshall    
 
-When clicked the user is presented with a form where they can update the current magnitude estimate of the object (if required) before downloading the OB.    
+[[20140506_164347.png]]  
 
-[[20140408_144512.png]]
-
-__new feature:__ **master lightcurves** for all objects are now plotted and presented both in the overview tab and the new photometry tab of each ticket.    
-
-[[20140408_145035.png]]  
-
-The light curve shows (where possible) an **estimate of the current magnitude** by fitting the most recent 10 days of light curve data with a 3rd order polynomial and some other trickery (see [here for more details](http://star.pst.qub.ac.uk/apollo/project%20notes%20for%20...%20generating%20native%20pessto%20marshall%20lightcurves.pessto%20marshall%20native%20lightcurves.py "Project Notes for ... Generating Native Pessto Marshall Lightcurves.PESSTO Marshall Native Lightcurves")).    
-There are also **download buttons** at the bottom of the photometry tabs to download **plain text photometry data** and a **light curve with an absolute time-scale** (not relative to the current date as presented by the marshall)      
-
-__new feature:__ Using the current magnitude estimate, a red warning is now shown above objects that have become **too faint for classification**.    
-
-[[20140408_145627.png]]
-
-__new feature:__ added a new importer for the **recalibrated LSQ photometry** data      
-__new feature:__ added a crawler to **grab comments from the individual LSQ candidate pages** (to find, for example, objects they have flagged as asteroids)      
-__feature update:__ added sexegesimal ra and dec to csv and plain text output      
-__feature update:__ added sexegesimal ra and dec to csv and plain text output      
-__feature update:__ added tooltip on hovering over skymapper links to remind users of credentials       
-__feature update:__ **CRTS importer now weeds out their spurious pre-discovery ‘detections’** so that we now have accurate discovery dates and last non-detection dates in the marshall (see [here for more details](http://star.pst.qub.ac.uk/apollo/project%20notes%20for%20...%20generating%20native%20pessto%20marshall%20lightcurves.cleaning%20up%20crts%20data.py "Project Notes for ... Generating Native Pessto Marshall Lightcurves.Cleaning Up CRTS Data"))  
-__feature update:__ external data from lupin now linked from the 'external data' link in the marshall top navbar      
-__feature update:__ updated live LSQ objects (i.e. not archived) already in the marshall with the new recalibrated LSQ photometry      
-__fixed bug:__ in calculation in official date of lastNonDetectionDate of objects found by more than one survey      
+__feature update:__ added cl util to convert all tables in mysql database to myisam    
+__feature update:__ added option to set the filename of the image when downloading from imageModal     
+__feature update:__ added timers to the crontab scripts to keep an eye on which tasks are a drain on CPU    
+__feature update:__ made the `update_transientbucketsummaries_flags.py` script 35% more efficient    
+__feature update:__ marshall now clears out `/tmp` directory of stale files (~2 days old) to free up space    
+__feature update:__ updated image modals to add download links for all images and moves heavy lifting done in javascript to the generated html    
+__fixed bug:__ in script run on marshall page load to update the counts in sidebar causing apache error logs to fill with unnecessary errors    
+__fixed bug:__ in sdss image stamp downloads -- reorganised the URL queryString to speed up downloads    
+__fixed bug:__ in wiserep data export (mysql database engine issue)    
+__fixed bug:__ increased resolution in imaging placeholders    
+__fixed bug:__ where timeout error text was being written onto sdss images    
 
 
-## March 5, 2014, v1.4      
+## April 14, 2014, v1.41        
 
-__new feature:__ added a table-view to view objects in a table as opposed to the ticket view. Click on the 'rows' button in the new view selector panel in the toolbar to see this new view.        
+__new feature:__ added a button to the actions block of non-classified objects that downloads a custom **classification OB** for that object (thanks to Laurent for his script that got me started here!)       
 
-[[20140305_155249.png]]    
+[[20140408_144448.png]]      
+     
 
-Click anywhere on an object's row to view the object's full ticket. Click on a column header to sort by that attribute, click again to reverse sort.        
+When clicked the user is presented with a form where they can update the current magnitude estimate of the object (if required) before downloading the OB.      
 
-[[20140305_155431.png]]    
+[[20140408_144512.png]]  
 
-__new feature:__ added two new plain text views for the marshall; csv and human readable plain text. Click on either of the two buttons on the right hand side of the new view selector panel in the toolbar.        
+__new feature:__ **master lightcurves** for all objects are now plotted and presented both in the overview tab and the new photometry tab of each ticket.      
 
-[[20140305_155732.png]]       
+[[20140408_145035.png]]    
 
-__new feature:__ added a download button to download the human readable csv version of the current pessto marshall view. Note this works for any search or list view and preserves sort preferences from whatever marshall page to choose to download from.        
+The light curve shows (where possible) an **estimate of the current magnitude** by fitting the most recent 10 days of light curve data with a 3rd order polynomial and some other trickery (see [here for more details][17].      
+There are also **download buttons** at the bottom of the photometry tabs to download **plain text photometry data** and a **light curve with an absolute time-scale** (not relative to the current date as presented by the marshall)        
 
-[[20140305_160010.png]]  
+__new feature:__ Using the current magnitude estimate, a red warning is now shown above objects that have become **too faint for classification**.      
 
-__feature update:__ added ability to search objects by PI name - you can now search via your own name if you are a PI and bookmark the search URL for quick access to all your objects (thanks Matt Nicholl for request.)        
+[[20140408_145627.png]]  
 
-[[20140305_160320.png]]   
+__new feature:__ added a new importer for the **recalibrated LSQ photometry** data        
+__new feature:__ added a crawler to **grab comments from the individual LSQ candidate pages** (to find, for example, objects they have flagged as asteroids)        
+__feature update:__ added sexegesimal ra and dec to csv and plain text output        
+__feature update:__ added sexegesimal ra and dec to csv and plain text output        
+__feature update:__ added tooltip on hovering over skymapper links to remind users of credentials         
+__feature update:__ **CRTS importer now weeds out their spurious pre-discovery ‘detections’** so that we now have accurate discovery dates and last non-detection dates in the marshall (see [here for more details][18]    
+__feature update:__ external data from lupin now linked from the 'external data' link in the marshall top navbar        
+__feature update:__ updated live LSQ objects (i.e. not archived) already in the marshall with the new recalibrated LSQ photometry        
+__fixed bug:__ in calculation in official date of lastNonDetectionDate of objects found by more than one survey        
 
-__feature update:__ cleanup up the ticket table toolbar        
-__feature update:__ increased frequency of OGLE parser - parses every 1hr (was every 3hrs)        
-__feature update:__ marshall now sorts by date added ascending by default (was date added descending)        
-__feature update:__ redshift now shown alongside distance in spectral classification block of object tickets        
-__fixed bug:__ in sdss stamp downloader (again)        
-__fixed bug:__ where NED links weren't working due to the precision of ra and dec being too high         
+
+## March 5, 2014, v1.4        
+
+__new feature:__ added a table-view to view objects in a table as opposed to the ticket view. Click on the 'rows' button in the new view selector panel in the toolbar to see this new view.          
+
+[[20140305_155249.png]]      
+
+Click anywhere on an object's row to view the object's full ticket. Click on a column header to sort by that attribute, click again to reverse sort.          
+
+[[20140305_155431.png]]      
+
+__new feature:__ added two new plain text views for the marshall; csv and human readable plain text. Click on either of the two buttons on the right hand side of the new view selector panel in the toolbar.          
+
+[[20140305_155732.png]]         
+
+__new feature:__ added a download button to download the human readable csv version of the current pessto marshall view. Note this works for any search or list view and preserves sort preferences from whatever marshall page to choose to download from.          
+
+[[20140305_160010.png]]    
+
+__feature update:__ added ability to search objects by PI name - you can now search via your own name if you are a PI and bookmark the search URL for quick access to all your objects (thanks Matt Nicholl for request.)          
+
+[[20140305_160320.png]]     
+
+__feature update:__ cleanup up the ticket table toolbar          
+__feature update:__ increased frequency of OGLE parser - parses every 1hr (was every 3hrs)          
+__feature update:__ marshall now sorts by date added ascending by default (was date added descending)          
+__feature update:__ redshift now shown alongside distance in spectral classification block of object tickets          
+__fixed bug:__ in sdss stamp downloader (again)          
+__fixed bug:__ where NED links weren't working due to the precision of ra and dec being too high           
 
 
-## February 26, 2014, v1.32      
+## February 26, 2014, v1.32        
 
-__new feature:__ added a drop-down list of web-service tools for each objects (NED, VizieR ....). The top level wrench button should explode __all__ of links into new tabs in you browser.        
+__new feature:__ added a drop-down list of web-service tools for each objects (NED, VizieR ....). The top level wrench button should explode __all__ of links into new tabs in you browser.          
 
-[[20140226_143731.png]]   
+[[20140226_143731.png]]     
 
-Two things to note:      
+Two things to note:        
 
-1. To use this feature make sure pop-ups are allowed for the pessto.org domain in your favourite browser.      
-2. If you're a chrome user these links will __open in new windows and not new tabs__ - unfortunately this is a 'feature' of chrome. You can overcome this will this browser extension (not ideal but still a solution): [One Window](https://chrome.google.com/webstore/detail/one-window/papnlnnbddhckngcblfljaelgceffobn?hl=en)      
+1. To use this feature make sure pop-ups are allowed for the pessto.org domain in your favourite browser.        
+2. If you're a chrome user these links will __open in new windows and not new tabs__ - unfortunately this is a 'feature' of chrome. You can overcome this will this browser extension (not ideal but still a solution): [One Window][19]        
 
-If you want to add other service tools please let Dave know.      
+If you want to add other service tools please let Dave know.        
 
-__new feature:__ added helper text for many of the 'clickable' elements on the webpages. Hover over an element for secondary information.        
+__new feature:__ added helper text for many of the 'clickable' elements on the webpages. Hover over an element for secondary information.          
+
+[[20140226_143950.png]]    
+
+__new feature:__ added link to calendar of supplementary telescope time and instructions on how to add to the calendar into the marshall navbar        
 
 [[20140226_143950.png]]  
 
-__new feature:__ added link to calendar of supplementary telescope time and instructions on how to add to the calendar into the marshall navbar      
+__feature update:__ added host redshift to host ticket block if available          
+__feature update:__ added server-side skymapper image caching          
+__feature update:__ cleaned up action button so they are now smaller and not as cluttered          
 
-[[20140226_143950.png]]
+[[20140226_144205.png]]  
 
-__feature update:__ added host redshift to host ticket block if available        
-__feature update:__ added server-side skymapper image caching        
-__feature update:__ cleaned up action button so they are now smaller and not as cluttered        
+__feature update:__ converted atel link in ticket-footer to drop-down to save space. Click the caret for drop-down menu and the button to explode all atel links into new browser tabs.        
 
-[[20140226_144205.png]]
+[[20140226_144314.png]]  
 
-__feature update:__ converted atel link in ticket-footer to drop-down to save space. Click the caret for drop-down menu and the button to explode all atel links into new browser tabs.      
+__feature update:__ links to external pages and assets should now open in a new tab in the user's browser          
+__feature update:__ option to add PI name only appears on objects that have been classified          
+__fixed bug:__ added in extra download of sdss images to catch the images that aren't downloaded due to timeouts          
+__fixed bug:__ manually updated skymapper images and urls after SMT > SKY name changes on skymapper webpages          
 
-[[20140226_144314.png]]
 
-__feature update:__ links to external pages and assets should now open in a new tab in the user's browser        
-__feature update:__ option to add PI name only appears on objects that have been classified        
-__fixed bug:__ added in extra download of sdss images to catch the images that aren't downloaded due to timeouts        
-__fixed bug:__ manually updated skymapper images and urls after SMT > SKY name changes on skymapper webpages        
+## February 21, 2014, v1.31        
 
+__new feature:__ added ability to add/change PI on object tickets          
 
-## February 21, 2014, v1.31      
+[[20140221_164945.png]]]     
 
-__new feature:__ added ability to add/change PI on object tickets        
+__new feature:__ added link in identity section of ticket to email the PI of the object (if PI is set)          
 
-[[20140221_164945.png]]]   
+[[20140221_165008.png]]             
 
-__new feature:__ added link in identity section of ticket to email the PI of the object (if PI is set)        
+## February 21, 2014, v1.3        
 
-[[20140221_165008.png]]           
+__new feature:__ added notifications to appear when an object has been moved to another workflow list. There is now the possibility to undo the move.        
 
-## February 21, 2014, v1.3      
+[[20140221_121715.png]]       
 
-__new feature:__ added notifications to appear when an object has been moved to another workflow list. There is now the possibility to undo the move.      
+__new feature:__ added option in function-bar to select the number of tickets to be displayed per page          
 
-[[20140221_121715.png]]     
+[[20140221_121639.png]]     
 
-__new feature:__ added option in function-bar to select the number of tickets to be displayed per page        
+__fixed bug:__ in ogle html parser          
+__fixed bug:__ a few display bugs in firefox rendering          
 
-[[20140221_121639.png]]   
+## February 18, 2014 v 1.21        
 
-__fixed bug:__ in ogle html parser        
-__fixed bug:__ a few display bugs in firefox rendering        
+__new feature:__ added OGLE colour context stamps to host info block on ticket when available (and SDSS is not available)          
+__feature update:__ added some overview info into the comments tab for easy inspection of the object while you comment          
+__feature update:__ added the discovery date to the marshall tickets -- note CRTS discovery dates are unrealistic, I may come up with a way of making these more accurate          
+__feature update:__ assets updated for fixed sidebar          
+__feature update:__ couple of rules added to the object name cleaning script for master objects          
+__feature update:__ navigation sidebar now remains fixed in place as user scrolls down page -- makes for easier navigation (and prettier)          
+__feature update:__ ogle colour context stamps are now cached on the marshall server          
+__feature update:__ the sort bar is should now sort in a more intuitive fashion. It will also now sort automatically when you select the option you want.          
+__fixed bug:__ placeholder images now retain square proportions (if you're superficial enough to care about such things)          
 
-## February 18, 2014 v 1.21      
+## February 17, 2014 v1.2        
 
-__new feature:__ added OGLE colour context stamps to host info block on ticket when available (and SDSS is not available)        
-__feature update:__ added some overview info into the comments tab for easy inspection of the object while you comment        
-__feature update:__ added the discovery date to the marshall tickets -- note CRTS discovery dates are unrealistic, I may come up with a way of making these more accurate        
-__feature update:__ assets updated for fixed sidebar        
-__feature update:__ couple of rules added to the object name cleaning script for master objects        
-__feature update:__ navigation sidebar now remains fixed in place as user scrolls down page -- makes for easier navigation (and prettier)        
-__feature update:__ ogle colour context stamps are now cached on the marshall server        
-__feature update:__ the sort bar is should now sort in a more intuitive fashion. It will also now sort automatically when you select the option you want.        
-__fixed bug:__ placeholder images now retain square proportions (if you're superficial enough to care about such things)        
+__new feature:__ added a command-line util to update the transientbucketsummaries flags          
+__new feature:__ added skymapper object importer          
+__feature update:__ added javascript function to execute in background to update sidebar counts - can now remove it from front end execution          
+__feature update:__ **MASSIVE speed enhancements to the marshall** - most MySQL queries required to display the webpages have been removed from the front-end loading of webpages.          
+__feature update:__ Many of the feeder survey importers now have a cl-util to trigger the imports          
+__feature update:__ sdss image downloader now updates new transientBucketSummaries table and not pesstoObjects          
+__feature update:__ updated conscripts to update transientBucketSummaries tables          
+__feature update:__ updating marshall database backup scripts          
+__fixed bug:__ fixed time-out issue causing ddss images not to download          
+__fixed bug:__ in downloading sdss images          
+__fixed bug:__ SDSS stamp downloaded checks the stamp has been downloaded before changing the status in the database          
+__fixed bug:__ when classifying object with no redshift          
+__fixed bug:__ where crts comments where being added to the wrong pessto objects (thanks Stefan T for finding bug)          
 
-## February 17, 2014 v1.2      
+## January 31, 2014 v1.11        
 
-__new feature:__ added a command-line util to update the transientbucketsummaries flags        
-__new feature:__ added skymapper object importer        
-__feature update:__ added javascript function to execute in background to update sidebar counts - can now remove it from front end execution        
-__feature update:__ **MASSIVE speed enhancements to the marshall** - most MySQL queries required to display the webpages have been removed from the front-end loading of webpages.        
-__feature update:__ Many of the feeder survey importers now have a cl-util to trigger the imports        
-__feature update:__ sdss image downloader now updates new transientBucketSummaries table and not pesstoObjects        
-__feature update:__ updated conscripts to update transientBucketSummaries tables        
-__feature update:__ updating marshall database backup scripts        
-__fixed bug:__ fixed time-out issue causing ddss images not to download        
-__fixed bug:__ in downloading sdss images        
-__fixed bug:__ SDSS stamp downloaded checks the stamp has been downloaded before changing the status in the database        
-__fixed bug:__ when classifying object with no redshift        
-__fixed bug:__ where crts comments where being added to the wrong pessto objects (thanks Stefan T for finding bug)        
+__new feature:__ added icons to each of the mutually exclusive workflow lists in the sidebar and the icon for the host list beside the object ID in the overview tab of each ticket          
 
-## January 31, 2014 v1.11      
+[[20140131_112856.png]]  
 
-__new feature:__ added icons to each of the mutually exclusive workflow lists in the sidebar and the icon for the host list beside the object ID in the overview tab of each ticket        
+__feature update:__  added new fonts          
+__feature update:__ added 'date added' to object info block of tickets          
+__feature update:__ added panstarrs ingesters to cronscript          
+__feature update:__ atel importer updated, given a cl-command and moved to the VM          
+__feature update:__ made the CRTS importer ~20 times more efficient and added a cl-command to run it (moving it from psdb to VM)          
+__feature update:__ updated panstarrs ingester, gave it a cl-util and moved it from psdb to VM          
+__feature update:__ updated atel parser and convert to dictionary for unicode          
 
-[[20140131_112856.png]]
+__fixed bug:__ adding an object to the atel queue from classification form does not fail any longer          
+__fixed bug:__ in sorting sql query for sorting by current magnitudes            
+__fixed bug:__ issues with javascript and sort functions not working          
+__fixed bug:__ where " would break comments          
+__fixed bug:__ where ingested CRTS objects where not getting flagged as ingested          
+__fixed bug:__ where light curve data was not listed in chronological order __fixed bug:__ where the sort would break on current magnitude if a search had already been performed          
+__fixed bug:__ in cone search algorithm          
 
-__feature update:__  added new fonts        
-__feature update:__ added 'date added' to object info block of tickets        
-__feature update:__ added panstarrs ingesters to cronscript        
-__feature update:__ atel importer updated, given a cl-command and moved to the VM        
-__feature update:__ made the CRTS importer ~20 times more efficient and added a cl-command to run it (moving it from psdb to VM)        
-__feature update:__ updated panstarrs ingester, gave it a cl-util and moved it from psdb to VM        
-__feature update:__ updated atel parser and convert to dictionary for unicode        
 
-__fixed bug:__ adding an object to the atel queue from classification form does not fail any longer        
-__fixed bug:__ in sorting sql query for sorting by current magnitudes          
-__fixed bug:__ issues with javascript and sort functions not working        
-__fixed bug:__ where " would break comments        
-__fixed bug:__ where ingested CRTS objects where not getting flagged as ingested        
-__fixed bug:__ where light curve data was not listed in chronological order __fixed bug:__ where the sort would break on current magnitude if a search had already been performed        
-__fixed bug:__ in cone search algorithm        
+## January 23, 2014 v1.1        
 
+__new feature:__ added a sort bar to the marshall ticket pages          
 
-## January 23, 2014 v1.1      
+[[20140123_161405.png]]   
 
-__new feature:__ added a sort bar to the marshall ticket pages        
+__new feature:__ added atel workflow dropdown            
 
-[[20140123_161405.png]] 
+__new feature:__ added links to sdss nearest object and exact location in overview tab of object tickets            
 
-__new feature:__ added atel workflow dropdown          
 
-__new feature:__ added links to sdss nearest object and exact location in overview tab of object tickets          
+__feature update:__ allow for all formats of sexegesimal coordinates to be converted in created new object form          
 
+__feature update:__ added new classifications to the drop down list in classification form          
 
-__feature update:__ allow for all formats of sexegesimal coordinates to be converted in created new object form        
+__feature update:__ updated forms to add a `redirectUrl` parameter ... when form submitted the user is redirected to this url          
 
-__feature update:__ added new classifications to the drop down list in classification form        
+__fixed bug:__ adding an object to the atel queue from classification form does not fail any longer          
 
-__feature update:__ updated forms to add a `redirectUrl` parameter ... when form submitted the user is redirected to this url        
+__fixed bug:__ adding new line to comment does not break actions script any longer          
 
-__fixed bug:__ adding an object to the atel queue from classification form does not fail any longer        
+__fixed bug:__ atel queue now shows the number of objects in the list (was stuck at 0)          
 
-__fixed bug:__ adding new line to comment does not break actions script any longer        
+__fixed bug:__ removed whitespace from relative date in latest comment          
 
-__fixed bug:__ atel queue now shows the number of objects in the list (was stuck at 0)        
+__fixed bug:__ `rewrite fits headers` cl-command does not crash any longer          
 
-__fixed bug:__ removed whitespace from relative date in latest comment        
+__fixed bug:__ where `"` would break comments          
 
-__fixed bug:__ `rewrite fits headers` cl-command does not crash any longer        
+__fixed bug:__ where atel links were doubled in warnings and ticket footers          
 
-__fixed bug:__ where `"` would break comments        
+## January 16, 2014 v 1.0        
 
-__fixed bug:__ where atel links were doubled in warnings and ticket footers        
+A **major update the the framework** supporting the pessto marshall. **MANY bug fixes** and a few new features. Here are just a few of the major improvements:        
 
-## January 16, 2014 v 1.0      
+**Browser support:** the marshall **works across all major browsers** (Chrome, Safari, Firefox and Opera). Have not tested in IE, but if anyone uses this browser please let me know how it looks and functions.        
 
-A **major update the the framework** supporting the pessto marshall. **MANY bug fixes** and a few new features. Here are just a few of the major improvements:      
+**Fully responsive design:** as the resolution of the monitor in La Silla is very low I've had reports that the marshall was cumbersome to use on this machine. The new framework uses a fully responsive design so it **should now be usable on small/lower resolution screens**. This also means you can now view and use the marshall on smart phones and tablets.         
 
-**Browser support:** the marshall **works across all major browsers** (Chrome, Safari, Firefox and Opera). Have not tested in IE, but if anyone uses this browser please let me know how it looks and functions.      
+**Search Bar**: The **search algorithm is now smarter**, stripping non alpha-numeric characters and making names lowercase before matching.        
 
-**Fully responsive design:** as the resolution of the monitor in La Silla is very low I've had reports that the marshall was cumbersome to use on this machine. The new framework uses a fully responsive design so it **should now be usable on small/lower resolution screens**. This also means you can now view and use the marshall on smart phones and tablets.       
+**Comments**: The bugs causing certain characters to mess up formatting in marshall have been ironed out. **Feel free to use all characters in your comments now!**        
 
-**Search Bar**: The **search algorithm is now smarter**, stripping non alpha-numeric characters and making names lowercase before matching.      
+**New object and classification forms**: the amount of **info required by the user has been reduced** to a minimum. Limits on the precision of certain values have been lifted so **forms should now be much less cumbersome to fill in and submit.** The forms should return you to the ticket you were working with so that you can see your changes.        
 
-**Comments**: The bugs causing certain characters to mess up formatting in marshall have been ironed out. **Feel free to use all characters in your comments now!**      
+## May 15, 2013 v 0.71        
 
-**New object and classification forms**: the amount of **info required by the user has been reduced** to a minimum. Limits on the precision of certain values have been lifted so **forms should now be much less cumbersome to fill in and submit.** The forms should return you to the ticket you were working with so that you can see your changes.      
+* All CRTS object predicted to be `HPM` or `Var` are archived from the inbox automatically.        
 
-## May 15, 2013 v 0.71      
+## January 25, 2013 v 0.7        
 
-* All CRTS object predicted to be `HPM` or `Var` are archived from the inbox automatically.      
+* **CRTS ingester has been completely rewritten** - the VOEvents coming from *skyAlerts* were unreliable at best. The marshall now parses the CRTS webpages for new objects. The lightcurve data for these objects (including the date of last non-detection) is lifted from the java-script used to build the CRTS lightcurve. **Comments from the CRTS Circulars are also lifted** and added to the Marshall in the *comments* field for the objects. The URLs currently parsed are:        
 
-## January 25, 2013 v 0.7      
+| Sub Survey | URL |        
+|:----|:----|        
+| CSS SN | http://nesssi.cacr.caltech.edu/catalina/AllSN.html |        
+| MLS SN | http://nesssi.cacr.caltech.edu/MLS/AllSN.html |        
+| SSS SN | http://nesssi.cacr.caltech.edu/SSS/AllSN.html |        
+| CSS SN/CV? | http://nesssi.cacr.caltech.edu/catalina/AllSNCV.html |        
+| MLS SN/CV? | http://nesssi.cacr.caltech.edu/MLS/AllSNCV.html |        
+| SSS SN/CV? | http://nesssi.cacr.caltech.edu/SSS/AllSNCV.html |        
+| CSS Others | http://nesssi.cacr.caltech.edu/catalina/AllOth.html |        
+| MLS Others | http://nesssi.cacr.caltech.edu/MLS/AllOth.html |        
+| SSS Others | http://nesssi.cacr.caltech.edu/SSS/AllOth.html |        
 
-* **CRTS ingester has been completely rewritten** - the VOEvents coming from *skyAlerts* were unreliable at best. The marshall now parses the CRTS webpages for new objects. The lightcurve data for these objects (including the date of last non-detection) is lifted from the java-script used to build the CRTS lightcurve. **Comments from the CRTS Circulars are also lifted** and added to the Marshall in the *comments* field for the objects. The URLs currently parsed are:      
+* The Marshall search function has been drastically improved - it was starting to take ~90s to search for an object, it now takes ~0.02s!        
+* Complete overhaul of the back-end code for the entire Marshall - this should make the marshall more stable.        
+* Logging is now included in all modules of the code making error checking and debugging much easier.        
+* Many minor modifications and bug fixes        
 
-| Sub Survey | URL |      
-|:----|:----|      
-| CSS SN | http://nesssi.cacr.caltech.edu/catalina/AllSN.html |      
-| MLS SN | http://nesssi.cacr.caltech.edu/MLS/AllSN.html |      
-| SSS SN | http://nesssi.cacr.caltech.edu/SSS/AllSN.html |      
-| CSS SN/CV? | http://nesssi.cacr.caltech.edu/catalina/AllSNCV.html |      
-| MLS SN/CV? | http://nesssi.cacr.caltech.edu/MLS/AllSNCV.html |      
-| SSS SN/CV? | http://nesssi.cacr.caltech.edu/SSS/AllSNCV.html |      
-| CSS Others | http://nesssi.cacr.caltech.edu/catalina/AllOth.html |      
-| MLS Others | http://nesssi.cacr.caltech.edu/MLS/AllOth.html |      
-| SSS Others | http://nesssi.cacr.caltech.edu/SSS/AllOth.html |      
+## December 4, 2012 v 0.65        
 
-* The Marshall search function has been drastically improved - it was starting to take ~90s to search for an object, it now takes ~0.02s!      
-* Complete overhaul of the back-end code for the entire Marshall - this should make the marshall more stable.      
-* Logging is now included in all modules of the code making error checking and debugging much easier.      
-* Many minor modifications and bug fixes      
+* Fixed a bug where LSQ last non-detection dates where not propagate if the LSQ team updated the date *AFTER* publishing their discovery.        
+* SDSS images are now taken from DR9 (originally DR7) - also if the object concerned is not in the SDSS survey area a statement to that effect is displayed where a blank image was original shown.        
+* CRTS object parsing has been put on hold - the VOEvent parsing consumed all the memory on the marshall web-server knocking the marshall off-line.        
+* A *fail* drop down menu has been added to the *queued for classification* list - if there's crap signal in the quick reductions, or nothing there at all, you can choose to just archive the object or move it back into the *classification targets* queue.        
 
-## December 4, 2012 v 0.65      
+[[2012.12.04t13.46s02_mac_screengrab.png]]     
 
-* Fixed a bug where LSQ last non-detection dates where not propagate if the LSQ team updated the date *AFTER* publishing their discovery.      
-* SDSS images are now taken from DR9 (originally DR7) - also if the object concerned is not in the SDSS survey area a statement to that effect is displayed where a blank image was original shown.      
-* CRTS object parsing has been put on hold - the VOEvent parsing consumed all the memory on the marshall web-server knocking the marshall off-line.      
-* A *fail* drop down menu has been added to the *queued for classification* list - if there's crap signal in the quick reductions, or nothing there at all, you can choose to just archive the object or move it back into the *classification targets* queue.      
+* Other minor bug fixes.        
 
-[[2012.12.04t13.46s02_mac_screengrab.png]]   
 
-* Other minor bug fixes.      
+## December 2, 2012 v 0.64        
 
+* Added the ability to move objects from the *follow queue* to a *followup complete* list. This move option is available only for objects in the followup queue.        
 
-## December 2, 2012 v 0.64      
+[[2012.12.02t18.49s12_mac_screengrab.png]]        
 
-* Added the ability to move objects from the *follow queue* to a *followup complete* list. This move option is available only for objects in the followup queue.      
+The *followup Complete* listing can be found in the reference section of the left sidebar.        
 
-[[2012.12.02t18.49s12_mac_screengrab.png]]      
+[[2012.12.02t18.49s43_mac_screengrab.png]]      
 
-The *followup Complete* listing can be found in the reference section of the left sidebar.      
+Note you can move objects from the *followup complete* list back into the *followup queue* if, for instance, you wish to get some late time observations in a couple of months time.        
 
-[[2012.12.02t18.49s43_mac_screengrab.png]]    
+## November 30, 2012 v0.63        
 
-Note you can move objects from the *followup complete* list back into the *followup queue* if, for instance, you wish to get some late time observations in a couple of months time.      
+* CRTS objects are now getting ingested from the voevent feeds brokered by [skyalerts][20]. **Currently the object MUST have a CRTS Circular released** to appear in the marshall inbox - this means that objects will not appear until someone (human within CRTS) has eyeballed the object and given it a predicted classification of *supernova* or *other*. The crts circular comments are automatically appended to the comment field for the related object in the marshall. The voevent feeds include:        
+	* CSS : within 5" of SDSS galaxy (css_ng)        
+	* CSS : flagged from P60 followup (css_p60)        
+	* CSS : all events with CRTS circular released (css_wc)        
+	* MLS : within 5" of SDSS galaxy (mls_ng)        
+	* MLS : flagged from P60 followup (mls_p60)        
+	* MLS : all events with CRTS circular released (mls_wc)        
+	* SSS : within 5" of SDSS galaxy (sss_ng)        
+	* SSS : flagged from P60 followup (sss_p60)        
+	* SSS : all events with CRTS circular released (sss_wc)        
 
-## November 30, 2012 v0.63      
+* Bug fix: alternative OGLE objects where not getting ingested due to small bug in the html parser.        
 
-* CRTS objects are now getting ingested from the voevent feeds brokered by [skyalerts](http://www.skyalert.org). **Currently the object MUST have a CRTS Circular released** to appear in the marshall inbox - this means that objects will not appear until someone (human within CRTS) has eyeballed the object and given it a predicted classification of *supernova* or *other*. The crts circular comments are automatically appended to the comment field for the related object in the marshall. The voevent feeds include:      
-	* CSS : within 5" of SDSS galaxy (css_ng)      
-	* CSS : flagged from P60 followup (css_p60)      
-	* CSS : all events with CRTS circular released (css_wc)      
-	* MLS : within 5" of SDSS galaxy (mls_ng)      
-	* MLS : flagged from P60 followup (mls_p60)      
-	* MLS : all events with CRTS circular released (mls_wc)      
-	* SSS : within 5" of SDSS galaxy (sss_ng)      
-	* SSS : flagged from P60 followup (sss_p60)      
-	* SSS : all events with CRTS circular released (sss_wc)      
+* New screencasts added to the Marshall Screencast Manual        
 
-* Bug fix: alternative OGLE objects where not getting ingested due to small bug in the html parser.      
 
-* New screencasts added to the Marshall Screencast Manual      
 
 
+## November 23, 2012 : v0.62        
 
+* added cv and galaxy to drop-down classification list         
+* fix bug that stopped marshall pages from being sorted by abs peak magnitude        
 
-## November 23, 2012 : v0.62      
+## 2012-11-20 : v0.61        
 
-* added cv and galaxy to drop-down classification list       
-* fix bug that stopped marshall pages from being sorted by abs peak magnitude      
+* OGLE events with full history are now automatically being added to the marshall. Many of the events are pretty old now, so someone from the targets team needs to clear them out. See the OGLE event page here:        
+http://ogle.astrouw.edu.pl/ogle4/transients/transients.html         
+* If known, the last pre-discovery, non-detection date for an event is now displayed in the *object info* ticket block - very useful for selecting young targets.        
+* There's now a link in the top navigation bar of the marshall called *finder charts* - please use this as a repository for all pessto object finder charts (until I can get this built into the marshall).        
 
-## 2012-11-20 : v0.61      
 
-* OGLE events with full history are now automatically being added to the marshall. Many of the events are pretty old now, so someone from the targets team needs to clear them out. See the OGLE event page here:      
-http://ogle.astrouw.edu.pl/ogle4/transients/transients.html       
-* If known, the last pre-discovery, non-detection date for an event is now displayed in the *object info* ticket block - very useful for selecting young targets.      
-* There's now a link in the top navigation bar of the marshall called *finder charts* - please use this as a repository for all pessto object finder charts (until I can get this built into the marshall).      
+## 2012-09-28 : v0.6        
 
 
-## 2012-09-28 : v0.6      
+### Added Features        
+* Add a search bar - currently you can search by an object name (searches master name and akas). Partial name searches and regexs are allowed.        
+* Add a sort bar - currently you can sort via:        
+	- absolute magnitude        
+	- obsdate        
+	- Magnitude        
+	- identity        
+	- prediction        
+	- distance, redshift, mpc, z        
+	- ra        
+	- dec        
+	- classification          
 
+### Bug fixes ###        
+* marshall asking for ptf credentials with requesting ptf images        
+* Semi-colons in comment truncating comments        
+* Absolute mag does not appear in either "Queued for ATEL" or "Classified" pages (for hosts where this is available).        
+* Very minor: Added LSQ12emi, added to observation targets, classified, selected "ATEL released". At some point, the target picked up a second alias. Currently in classified list.        
+* absolute magnitude determined from transient redshift not displayed        
+* Aliases (AKA) do not appear under the primary when a duplicate is entered (so user has no idea where their object went)        
+* Other minor bug fixes        
 
-### Added Features      
-* Add a search bar - currently you can search by an object name (searches master name and akas). Partial name searches and regexs are allowed.      
-* Add a sort bar - currently you can sort via:      
-	- absolute magnitude      
-	- obsdate      
-	- Magnitude      
-	- identity      
-	- prediction      
-	- distance, redshift, mpc, z      
-	- ra      
-	- dec      
-	- classification        
+## 2012-09-07 : v0.5 - first beta release        
 
-### Bug fixes ###      
-* marshall asking for ptf credentials with requesting ptf images      
-* Semi-colons in comment truncating comments      
-* Absolute mag does not appear in either "Queued for ATEL" or "Classified" pages (for hosts where this is available).      
-* Very minor: Added LSQ12emi, added to observation targets, classified, selected "ATEL released". At some point, the target picked up a second alias. Currently in classified list.      
-* absolute magnitude determined from transient redshift not displayed      
-* Aliases (AKA) do not appear under the primary when a duplicate is entered (so user has no idea where their object went)      
-* Other minor bug fixes      
+* The marshall workflow is now fully implemented within the marshall - an object can now be processed from the inbox and make it's way through the marshall, appearing in the relevant 'queues' at the correct time, see screencasts 001 and 002 for more details.        
+* Ability to create a new object 'ticket' from scratch using the 'create new object' button.        
 
-## 2012-09-07 : v0.5 - first beta release      
+[[2012.09.07t15.02s52_mac_screengrab.png]]       
 
-* The marshall workflow is now fully implemented within the marshall - an object can now be processed from the inbox and make it's way through the marshall, appearing in the relevant 'queues' at the correct time, see screencasts 001 and 002 for more details.      
-* Ability to create a new object 'ticket' from scratch using the 'create new object' button.      
+[[2012.09.07t15.05s15_mac_screengrab.png]]        
 
-[[2012.09.07t15.02s52_mac_screengrab.png]]     
+* Users now have the capability to classify objects within the marshall via a 'classify' button on the top left of the object ticket. This pulls down a dropdown form.        
 
-[[2012.09.07t15.05s15_mac_screengrab.png]]      
+[[2012.09.07t15.08s03_mac_screengrab.png]]      
 
-* Users now have the capability to classify objects within the marshall via a 'classify' button on the top left of the object ticket. This pulls down a dropdown form.      
+* add ability to comment on candidates        
 
-[[2012.09.07t15.08s03_mac_screengrab.png]]    
+* Many bug fixes (I won't bore you with the details).        
+<br><br>        
 
-* add ability to comment on candidates      
+## 2012-08-08 : v0.2        
 
-* Many bug fixes (I won't bore you with the details).      
-<br><br>      
+* 'Move' drop-down buttons added to object tickets - these provide the ability to push objects to the *inbox*, *obs queue* or *follow queue*.         
+[[2012.08.09t22.48s44_mac_screengrab.png]]  
+* Fixed : top navigation bar *marshall* link fixed.         
+* Fixed (partially) : Marshall now displayed somewhat ok in Firefox (except for some strange image quirks to be ironed out).        
+* Fixed : Issue of blocked links and images of PS1 objects - username and password now bypassed.        
 
-## 2012-08-08 : v0.2      
+## 2012-08-06 : v0.1        
 
-* 'Move' drop-down buttons added to object tickets - these provide the ability to push objects to the *inbox*, *obs queue* or *follow queue*.       
-[[2012.08.09t22.48s44_mac_screengrab.png]]
-* Fixed : top navigation bar *marshall* link fixed.       
-* Fixed (partially) : Marshall now displayed somewhat ok in Firefox (except for some strange image quirks to be ironed out).      
-* Fixed : Issue of blocked links and images of PS1 objects - username and password now bypassed.      
+* Marshall displayed correctly in webkit based browsers (chrome & safari).  
 
-## 2012-08-06 : v0.1      
 
-* Marshall displayed correctly in webkit based browsers (chrome & safari).      
+[1]: http://i.imgur.com/evgce93.png  
+[2]: http://i.imgur.com/O3NOL5t.png  
+[3]: http://i.imgur.com/rOwHeQ3.png  
+[4]: http://i.imgur.com/tC1RQIm.png  
+[5]: http://i.imgur.com/YJVDQDd.png  
+[6]: http://i.imgur.com/hODhYut.png  
+[7]: http://observ.pereplet.ru/sn_e.html  
+[8]: http://www.cbat.eps.harvard.edu/unconf/tocp.html "CBAT "Transient Objects Confirmation Page""  
+[9]: http://www.rochesterastronomy.org/snimages/ "Bright Supernova"  
+[10]: http://i.imgur.com/xrXTWvi.png  
+[11]: http://i.imgur.com/3CxgVNP.png  
+[12]: http://i.imgur.com/saRiuvc.png  
+[13]: http://i.imgur.com/ElUDaK4.png  
+[14]: http://i.imgur.com/jHUepAK.png  
+[15]: http://i.imgur.com/LgraDos.png  
+[16]: http://i.imgur.com/7Nc4etj.png  
+[17]: http://star.pst.qub.ac.uk/apollo/project%20notes%20for%20...%20generating%20native%20pessto%20marshall%20lightcurves.pessto%20marshall%20native%20lightcurves.py "Project Notes for ... Generating Native Pessto Marshall Lightcurves.PESSTO Marshall Native Lightcurves")  
+[18]: http://star.pst.qub.ac.uk/apollo/project%20notes%20for%20...%20generating%20native%20pessto%20marshall%20lightcurves.cleaning%20up%20crts%20data.py "Project Notes for ... Generating Native Pessto Marshall Lightcurves.Cleaning Up CRTS Data")  
+[19]: https://chrome.google.com/webstore/detail/one-window/papnlnnbddhckngcblfljaelgceffobn?hl=en  
+[20]: http://www.skyalert.org  
