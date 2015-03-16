@@ -1,3 +1,72 @@
+## March 16, 2015, v2.2
+
+__new feature:__ added a snooze button to the inbox tickets. Whenever there's not enough data to determine whether we want to classify an object, hit the snooze button. The object will reappear whenever more photometry is added to the marshall.
+
+![](http://i.imgur.com/evgce93.png)
+
+__new feature:__ added an 'object resurrector' that scans the archive for objects that are on the rise again and moves them back to the inbox
+
+![](http://i.imgur.com/O3NOL5t.png)
+
+**new feature:** history tabs added to each ticket - gives a timeline of events as an object ticket travels through the marshall
+
+![](http://i.imgur.com/rOwHeQ3.png)
+
+**new feature:**  new object priority scheme added
+
+If you select `classification targets`, `followup targets` or `all targets` from the sidebar, you will see the tickets now have a colour coded priority scheme.
+
+![](http://i.imgur.com/tC1RQIm.png)
+
+For the classification targets you can choose between:
+
+1. HIGH (green)
+2. MEDIUM (amber)
+3. LOW (red) 
+
+and for the followup targets the scheme is the familiar:
+
+1. CRITICAL (green)
+2. IMPORTANT (amber)
+3. USEFUL (red) 
+
+To change the priority of the object select an option from the new dropdown in the actions block of the ticket:
+
+![](http://i.imgur.com/YJVDQDd.png)
+
+and finally to sort by priority, select priority from the sort-by dropdown:
+
+![](http://i.imgur.com/hODhYut.png)
+
+
+**feature update:** bright sne list only added to the marshall if the transient already exists in marshall
+**feature update:** tocp comments now updated on archived objects
+**feature update:** added initial LSQ discovery date marshall entries to transient history comments
+**feature update:** html table view option now persists between page clicks
+**feature update:** the default number of rows in html table view is increase from 10 to 100
+**feature update:** add an "all" list to the reference section of the sidebar to few all tickets in the marshall
+**feature update:** history comments now show when object added directly to the archive
+**feature update:** add more info in sdss when navigating to the location in sdss
+**feature update:** action buttons increased in size & various bug fixes
+**feature update:** updated sdss checker for new sdss urls
+
+
+**fixed bug:** classification date was showing as the date the classification was entered into the marshall rather than the actual date of the classification
+**fixed bug:** some flicker URLs where not getting converted to images
+**fixed bug:** rescue orphan code was locking mysql tables for too long causing internal server errors
+**fixed bug:** in escaping characters in comments
+**fixed bug:** in orphan rescuer code
+**fixed bug:** where current mag estimate > 20.5 the OB generator crashed
+**fixed bug:** pessto icon in sidebar now links to inbox
+**fixed bug:** corrected name field in OBs so files are not overwritten in P2PP
+**fixed bug:** classification form now showing dropdowns
+**fixed bug:** in classification of objects where no phase is given
+**fixed bug:** in ordering lists by latest comment
+**fixed bug:** in atel parser (more human errors in atels)
+**fixed bug:** in parsing unicode in atels
+**fixed bug:** when passing credentials to single document web downloader
+**fixed bug:** in cone search algorithm
+
 ## December 19, 2014, v2.1
 
 __new feature:__ [MASTER](http://observ.pereplet.ru/sn_e.html) transients are now imported automatically (with image stamps and comments)  
