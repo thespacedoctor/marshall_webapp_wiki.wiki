@@ -4,7 +4,7 @@
 
 ![][20150421114522]
 
-[20150421114522]: https://www.dropbox.com/s/cttkjiwbpk7gysj/Screenshot%202015-04-21%2011.45.20.PNG?raw=1 "dropbox screengrab" width=400px
+[20150421114522]: https://www.dropbox.com/s/cttkjiwbpk7gysj/Screenshot%202015-04-21%2011.45.20.PNG?raw=1
 
 The ASASSN SN list is parsed from the plain text file found linked of their main [ASAS-SN Supernovae page](http://www.astronomy.ohio-state.edu/~assassin/sn_list.html "ASAS-SN Supernovae"). All objects from this list are added straight into the marshall inbox
 
