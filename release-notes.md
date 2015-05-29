@@ -1,31 +1,32 @@
 ## May 29, 2015, v 2.3
 
-__new feature:__ All LSQ imports now coming directly from the LSQ databases at NERSC (previously we were hammering their HTML pages). Importer now runs every 30 minutes. Here's what the importer does:
+__new feature:__ All LSQ imports now coming directly from the LSQ databases at NERSC (previously we were hammering their HTML pages). Importer now runs every 30 minutes. Here's what the importer does:  
 
 ![][20150529124333]
 
 [20150529124333]: https://www.dropbox.com/s/xum8tge1v0fbj5y/Screenshot%202015-05-29%2012.43.32.PNG?raw=1
 
-__new feature:__ added a new [ASASSN HTML](http://www.astronomy.ohio-state.edu/~assassin/transients.html "ASAS-SN Transients") parser - running once an hour
-__new feature:__ added CRTS sleeper lists to the Marshall imports (objects added only when a match is found in the marshall)
-__new feature:__ added [MPC](http://www.minorplanetcenter.net/iau/mpc.html "IAU Minor Planet Center") checker for all objects in marshall live lists
-__new feature:__ added postgres to mysql converter code for lsq database
+__new feature:__ added a new [ASASSN HTML](http://www.astronomy.ohio-state.edu/~assassin/transients.html "ASAS-SN Transients") parser - running once an hour  
+__new feature:__ added CRTS sleeper lists to the Marshall imports (objects added only when a match is found in the marshall)  
+__new feature:__ added [MPC](http://www.minorplanetcenter.net/iau/mpc.html "IAU Minor Planet Center") checker for all objects in marshall live lists  
+__new feature:__ added postgres to mysql converter code for lsq database  
 
 
-__feature update:__ added `NONE` to the priority scheme for followup objects
-__feature update:__ all SDSS info is now migrated to SSDS DR12
-__feature update:__ objects can only be resurrected and archived 3 times in a row before they **remain** in the archive (not resurrected until human intervention)
+__feature update:__ added `NONE` to the priority scheme for followup objects  
+__feature update:__ all SDSS info is now migrated to SSDS DR12  
+__feature update:__ objects can only be resurrected and archived 3 times in a row before they **remain** in the archive (not resurrected until human intervention)  
 
-__fixed bug:__ contnorm, EXT_OBJ, TOT_FLUX now set to 'F' in FITS heaaders (was blank)
-__fixed bug:__ in asassn comments screwing up marshall pages
-__fixed bug:__ in asassn imports with dec between -1 and 0 (they were entered as +ve)
-__fixed bug:__ in classification added dates in ticket histories
-__fixed bug:__ in correcting ra and dec in efosc spectra
-__fixed bug:__ in crts importer
-__fixed bug:__ in spectral type sorting
-__fixed bug:__ in unicode in pi name
-__fixed bug:__ peak magnitude and absolute magnitude were not being calculated and displayed
-__fixed bug:__ white space removed from start of comment dates
+
+__fixed bug:__ contnorm, EXT_OBJ, TOT_FLUX now set to 'F' in FITS heaaders (was blank)  
+__fixed bug:__ in asassn comments screwing up marshall pages  
+__fixed bug:__ in asassn imports with dec between -1 and 0 (they were entered as +ve)  
+__fixed bug:__ in classification added dates in ticket histories  
+__fixed bug:__ in correcting ra and dec in efosc spectra  
+__fixed bug:__ in crts importer  
+__fixed bug:__ in spectral type sorting  
+__fixed bug:__ in unicode in pi name  
+__fixed bug:__ peak magnitude and absolute magnitude were not being calculated and displayed  
+__fixed bug:__ white space removed from start of comment dates  
 
 
 
