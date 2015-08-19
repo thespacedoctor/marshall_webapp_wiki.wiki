@@ -1,3 +1,39 @@
+## August 19, 2015, v2.4
+
+__new feature:__ added 'snooze' list to the marshall sidebar  
+
+![](https://i.imgur.com/vEMsfKI.png)  
+
+You can now see all of the objects that have been 'snoozed' and choose to move them elsewhere.   
+
+__new feature:__ added a name/URL switcher to change URLs from bright sn list webpages to the original survey when available  
+__new feature:__ added code to handle the new 'snoozed' list/archive resurrection separation  
+__new feature:__ added a CL-util to add HTM ids and indexing to database tables  
+
+__feature update:__ added a list parameter to the identity block of object tickets  
+
+![](https://i.imgur.com/CCSSe68.png)  
+
+__feature update:__ added classification phase details to plain text outputs  
+__feature update:__ added full filepath logging to logging syntax  
+__feature update:__ reimported all OGLE data into the marshall database to add limiting magnitudes and magnitude errors to the OGLE transients    
+__feature update:__ separated the code that resurrects objects from the archive list from code that 'unsnoozes' objects  
+__feature update:__ updated to the atel parser to catch more human errors in object naming and coordinates  
+__feature update:__ updating atel parser to find the following names Gaia, DES, ASASSN, new PS1, HFF, HSC, iPTF, Skymapper  
+
+__fixed bug:__ adding limiting magnitudes to the database to clean up lightcures and correct discovery and non-detection dates  
+__fixed bug:__ added code changes to lightcurves and transientBucketSummaries flags to correct OGLE last non-detection and discovery dates  
+__fixed bug:__ asassn transients where getting classified as UNK whenever the asassn webpages were updated  
+__fixed bug:__ classified objects in archive can now be moved directly to "followup targets" or "review for followup"  
+__fixed bug:__ in counting classified target count in sidebar  
+__fixed bug:__ in HTM generation  
+__fixed bug:__ in LSQ comment imports  
+__fixed bug:__ in NTT data / transientBucket crossmatches  
+__fixed bug:__ new naming scheme for OGLE objects now accommodated for  
+__fixed bug:__ when marshall crashed when mjd given to 'create ticket' form instead of date  
+__fixed bug:__ where duplicate master comments were added constanly (~800 identical comments in some cases)  
+
+
 ## May 29, 2015, v 2.3
 
 __new feature:__ All LSQ imports now coming directly from the LSQ databases at NERSC (previously we were hammering their HTML pages). Importer now runs every 30 minutes. Here's what the importer does:  
