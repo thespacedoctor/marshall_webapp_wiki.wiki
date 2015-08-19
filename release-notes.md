@@ -1,6 +1,6 @@
 ## August 19, 2015, v2.4
 
-__new feature:__ added 'snooze' list to the marshall sidebar  
+__new feature:__ added 'snooze' list to the marshall sidebar. [See the wiki entry here for details about the snooze function and the archived object resurrector](Snoozed-Objects-and-Object-Resurrector).
 
 ![](https://i.imgur.com/vEMsfKI.png)  
 
