@@ -1,6 +1,4 @@
 ## March 24, 2016, v2.6
-
-## PESSTO Marshall Engine  
   
 **new feature**:  added gaia transients importer  
   
