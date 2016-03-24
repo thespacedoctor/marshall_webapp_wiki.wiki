@@ -1,3 +1,109 @@
+## March 24, 2016, v2.6
+
+## PESSTO Marshall Engine  
+  
+**new feature**:  added gaia transients importer  
+  
+The Gaia transients list is now imported from [here](http://gsaweb.ast.cam.ac.  uk/alerts/alertsindex "Gaia Alerts Index"). As these transients do not have   image stamps, where possible, a PS1 grey-scale stamp is provided with a target   indicator added at the location of the transient.  
+  
+![][20160324151416]  
+  
+[20160324151416]: https://i.imgur.com/IqxNS4H.png  
+  
+**new feature**: PS1 location maps added in host info block  
+  
+![][20160324145649]  
+  
+[20160324145649]: https://i.imgur.com/Axms3pR.png  
+  
+In most casing the PS1 location map will replace the SDSS and OGLE color maps.   However, now if you click on the location map the modal that appears will   reveal all map available for the transient.  
+  
+![][20160324150838]  
+  
+[20160324150838]: https://i.imgur.com/LYY1v84.png
+  
+  
+  
+  
+__new feature:__ added TNS import/export to the marshall  
+  
+![][20160324150558]  
+  
+[20160324150558]: https://i.imgur.com/YklOqxz.png  
+  
+Transients are automatically imported from the TNS and SN/AT names are   assigned as the master designation for matched objects in the marshall. **All**   PS1 targets entering the marshall get pushed to the TNS for AT names and LSQ   targets added to the classification queue also get AT names.  
+  
+__new feature:__ added DES bright transient importer  
+  
+The DES bright transient list is now import automatically into the marshall   from [here](https://portal.nersc.gov/des-sn/transients/ "DES-SN | transients").  
+  
+![][20160324150340]  
+  
+[20160324150340]: https://i.imgur.com/MQOoatl.png  
+  
+__new feature:__ added a members list link to topnav bar.  
+  
+Click on the link to get an up-to-date list of PESSTO members.  
+  
+![][20160324151013]  
+  
+[20160324151013]: https://i.imgur.com/dws0VMg.png  
+  
+![][20160324151035]  
+  
+[20160324151035]: https://i.imgur.com/teVo6dK.png
+  
+__new feature:__ added a xmatches resource to the marshall api  
+  
+Click on the `xmatches` link on the topnavbar to reveal a table of all the   catalogues the marshall currently crossmatches transients against to provide a   contextual classification.  
+  
+![][20160324151134]  
+  
+[20160324151134]: https://i.imgur.com/dPCayuj.png
+  
+![][20160324151201]  
+  
+[20160324151201]: https://i.imgur.com/tFpZyQP.png
+  
+  
+**updated feature**: Image stamp modal now shows stamps from all surveys (not   just one).  
+  
+Click on a stamp with AKA IDs to see all survey stamps.  
+  
+![][20160324152111]  
+  
+[20160324152111]: https://i.imgur.com/A7LBbt5.png  
+  
+__feature update:__ adding a script to fix incorrect TNS classification dates  
+__feature update:__ adding the discovery names from the TNS  
+__feature update:__ ps1 names should now trump css names  
+__feature update:__ added the best host redshift we have to the host info   block on object tickets  
+__feature update:__ sped up import of transients into pesstoObjects table (esp   for large numbers)  
+__feature update:__ added a discovery mag to the lightcurve block of the   transient tickets  
+__feature update:__ panstarrs importer now imports GW transients  
+__feature update:__ added discovery mag to lightcurve block of tickets  
+__feature update:__ updated SDSS links to read DR12  
+__feature update:__ added a CL-util to add HTM ids and indexing to database   tables  
+
+__fixed bug:__ survey from classification survey not added from TNS  
+__fixed bug:__ classification dates from TNS are now truly the classification   dates (not discovery dates)  
+__fixed bug:__ AT and SN names were not getting added to the marshall from the   TNS (only discovery survey names)  
+__fixed bug:__ where the tocp pages may sometimes exclude the decimal in RA/  DEC hour value  
+__fixed bug:__ master SN html page regex was broken. Now fixed and a try,   except clause added so code continues if a new pattern breaks regex again  
+__fixed bug:__ first and last object on assasn transients page were not added   to marshall  
+__fixed bug:__ added a check for -ve RAs in imports (add 360 if -ve)  
+__fixed bug:__ SDSS coverage checker should now be more accurate - was missing   a few objects and claiming they weren't in SDSS footprint when they were  
+__fixed bug:__ count of tickets matched against static catalogues  
+__fixed bug:__ OGLE importer falling over when an object failed to make it   above our designated detection limit (mag error < 0.3)  
+__fixed bug:__ aka survey credentials not getting passed to URL  
+__fixed bug:__ fonts fixed in chrome and safari  
+__fixed bug:__ increase match radius of MPC  
+__fixed bug:__ small bug in sortable tables fixed  
+__fixed bug:__ code was bailing when mysql data truncation error occurred  
+__fixed bug:__ opened up SDSS search square to find more objects and correctly   assign SDSS coverage status  
+__fixed bug:__ updating ra dec converter to be more lenient with messed up   coordinates  
+
+
 ## September 30, 2015, v2.5  
 
 
